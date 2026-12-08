@@ -6,7 +6,7 @@ O servidor ficará na VPS. Os seus amigos continuarão usando o executável `EDO
 
 ## 1. Requisitos
 
-Você precisa de:
+Você precisa de::
 
 - Uma VPS com Ubuntu 22.04 ou mais recente.
 - Acesso SSH como usuário com `sudo`.
