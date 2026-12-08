@@ -1,0 +1,77 @@
+{
+  "concurrencyHint": -1,
+  "lobbyListingPort": 7922,
+  "lobbyMaxConnections": 64,
+  "roomHostingPort": 7911,
+  "repos": [
+    {
+      "name": "scripts",
+      "remote": "__PAYLOAD__/scripts",
+      "path": "./runtime/sync/scripts",
+      "webhookPort": 34343,
+      "webhookToken": "change-this-scripts-token"
+    },
+    {
+      "name": "databases",
+      "remote": "__PAYLOAD__/databases",
+      "path": "./runtime/sync/databases",
+      "webhookPort": 62672,
+      "webhookToken": "change-this-databases-token"
+    },
+    {
+      "name": "banlists",
+      "remote": "__PAYLOAD__/banlists",
+      "path": "./runtime/sync/banlists",
+      "webhookPort": 49382,
+      "webhookToken": "change-this-banlists-token"
+    },
+    {
+      "name": "bin",
+      "remote": "__PAYLOAD__/bin",
+      "path": "./runtime/sync/bin",
+      "webhookPort": 43632,
+      "webhookToken": "change-this-bin-token"
+    }
+  ],
+  "banlistProvider": {
+    "observedRepos": ["banlists"],
+    "fileRegex": ".*\\.lflist\\.conf"
+  },
+  "coreProvider": {
+    "observedRepos": ["bin"],
+    "fileRegex": ".*libocgcore\\.so",
+    "tmpPath": "./runtime/tmp",
+    "coreType": "hornet",
+    "loadPerRoom": true
+  },
+  "dataProvider": {
+    "observedRepos": ["databases"],
+    "fileRegex": ".*\\.cdb"
+  },
+  "logHandler": {
+    "serviceSinks": {
+      "gitRepo": {"type": "stdout", "properties": {}},
+      "multirole": {"type": "stdout", "properties": {}},
+      "banlistProvider": {"type": "stdout", "properties": {}},
+      "coreProvider": {"type": "stdout", "properties": {}},
+      "dataProvider": {"type": "stdout", "properties": {}},
+      "logHandler": {"type": "stdout", "properties": {}},
+      "replayManager": {"type": "stdout", "properties": {}},
+      "scriptProvider": {"type": "stdout", "properties": {}},
+      "other": {"type": "stdout", "properties": {}}
+    },
+    "ecSinks": {
+      "core": {"type": "stderr", "properties": {}},
+      "official": {"type": "stderr", "properties": {}},
+      "speed": {"type": "stderr", "properties": {}},
+      "rush": {"type": "stderr", "properties": {}},
+      "other": {"type": "stderr", "properties": {}}
+    },
+    "roomLogging": {"enabled": true, "path": "./runtime/room-logs"}
+  },
+  "replayManager": {"save": true, "path": "./runtime/replays"},
+  "scriptProvider": {
+    "observedRepos": ["scripts"],
+    "fileRegex": ".*\\.lua"
+  }
+}

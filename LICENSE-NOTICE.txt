@@ -1,0 +1,3 @@
+Este protótipo contém código original de estrutura da aplicação. Ele não inclui o YGOPro-Core, scripts de cartas, banco de cartas ou imagens de cartas.
+
+Antes de redistribuir o cliente, verifique as licenças de todos os componentes incorporados. O YGOPro-Core e seus forks podem ter licenças e APIs distintas. Não presuma que imagens, textos ou bancos de cartas estejam cobertos pela licença do motor.

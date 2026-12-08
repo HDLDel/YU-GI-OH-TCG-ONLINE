@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Project Ignis: EDOPro
+Comment=The bleeding-edge automatic duel simulator
+Path={INSTALL_PATH}
+Exec={INSTALL_PATH}/EDOPro
+Icon={INSTALL_PATH}/textures/AppIcon.png
+Terminal=false
+Categories=Game;CardGame;
+StartupWMClass=EDOPro

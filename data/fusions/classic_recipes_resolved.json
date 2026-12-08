@@ -1,0 +1,2079 @@
+{
+  "version": 1,
+  "generated_by": "tools/generate_fusion_scripts.py",
+  "source": "classic_recipes.json + fusion_aliases.json",
+  "counts": {
+    "valid": 42,
+    "partial": 2,
+    "invalid": 4,
+    "total": 48,
+    "fusions": 33,
+    "rituals": 15,
+    "duplicate_results": 0,
+    "self_fusions": 0
+  },
+  "duplicates": [],
+  "self_fusions": [],
+  "fusions": [
+    {
+      "id": "fusion-001",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão Definitivo de Olhos Azuis",
+        "passcode": 23995346,
+        "name": "Dragão Definitivo de Olhos Azuis",
+        "name_en": "Blue-Eyes Ultimate Dragon",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Dragão Branco de Olhos Azuis",
+          "passcode": 89631139,
+          "name": "Dragão Branco de Olhos Azuis",
+          "name_en": "Blue-Eyes White Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Dragão Branco de Olhos Azuis",
+          "passcode": 89631139,
+          "name": "Dragão Branco de Olhos Azuis",
+          "name_en": "Blue-Eyes White Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Dragão Branco de Olhos Azuis",
+          "passcode": 89631139,
+          "name": "Dragão Branco de Olhos Azuis",
+          "name_en": "Blue-Eyes White Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Blue-Eyes Ultimate Dragon"
+    },
+    {
+      "id": "fusion-002",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Caveira Flamejante",
+        "passcode": 26293219,
+        "name": "Burning Skull Head",
+        "name_en": "Burning Skull Head",
+        "type": 33,
+        "status": "resolved",
+        "method": "catalog"
+      },
+      "materials": [
+        {
+          "input": "Crânio Invocado",
+          "passcode": 70781052,
+          "name": "Caveira Invocada",
+          "name_en": "Summoned Skull",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Senhor das Chamas",
+          "passcode": 41089128,
+          "name": "Senhor das Chamas",
+          "name_en": "Flame Ruler",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "invalid",
+      "issues": [
+        "resultado não é Monstro de Fusão no catálogo"
+      ],
+      "notes": "Flame Swordsman"
+    },
+    {
+      "id": "fusion-003",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão Caveira Negro",
+        "passcode": 11901678,
+        "name": "Dragão Caveira Negro",
+        "name_en": "Black Skull Dragon",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Caveira Invocada",
+          "passcode": 70781052,
+          "name": "Caveira Invocada",
+          "name_en": "Summoned Skull",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Dragão Negro de Olhos Vermelhos",
+          "passcode": 74677422,
+          "name": "Dragão Negro de Olhos Vermelhos",
+          "name_en": "Red-Eyes Black Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Black Skull Dragon"
+    },
+    {
+      "id": "fusion-004",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Gaia, o Cavaleiro Dragão",
+        "passcode": 66889139,
+        "name": "Gaia, o Matador de Dragões",
+        "name_en": "Gaia the Dragon Champion",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Gaia, o Cavaleiro Impetuoso",
+          "passcode": 6368038,
+          "name": "Gaia, o Cavaleiro Impetuoso",
+          "name_en": "Gaia The Fierce Knight",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Dragão Maldito (Curse of Dragon)",
+          "passcode": 28279543,
+          "name": "Maldição do Dragão",
+          "name_en": "Curse of Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Gaia the Dragon Champion"
+    },
+    {
+      "id": "fusion-005",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão de Mil Olhos",
+        "passcode": 63519819,
+        "name": "Restrição dos Mil Olhos",
+        "name_en": "Thousand-Eyes Restrict",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Renunciado",
+          "passcode": 64631466,
+          "name": "Renunciado",
+          "name_en": "Relinquished",
+          "type": 161,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Ídolo dos Mil Olhos",
+          "passcode": 27125110,
+          "name": "Ídolo dos Mil Olhos",
+          "name_en": "Thousand-Eyes Idol",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Fusão especial (efeito do Renunciado)",
+        "passcode": null,
+        "status": "unresolved",
+        "reason": "Thousand-Eyes Restrict é invocado por efeito (Relinquished Fusion), não por Polymerization."
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Thousand-Eyes Restrict"
+    },
+    {
+      "id": "fusion-006",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão Milenar",
+        "passcode": 41462083,
+        "name": "Dragão Milenar",
+        "name_en": "Thousand Dragon",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Mago do Tempo",
+          "passcode": 71625222,
+          "name": "Mago do Tempo",
+          "name_en": "Time Wizard",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bebê Dragão",
+          "passcode": 88819587,
+          "name": "Dragão Filhote",
+          "name_en": "Baby Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Thousand Dragon"
+    },
+    {
+      "id": "fusion-007",
+      "type": "fusion",
+      "era": "DM/GX",
+      "result": {
+        "input": "Mestre de Oz",
+        "passcode": 27134689,
+        "name": "Mestre de Oz",
+        "name_en": "Master of Oz",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Des Koala",
+          "passcode": 69579761,
+          "name": "Des Koala",
+          "name_en": "Des Koala",
+          "type": 2097185,
+          "status": "resolved",
+          "method": "catalog"
+        },
+        {
+          "input": "Grande Koala",
+          "passcode": 42129512,
+          "name": "Grande Coala",
+          "name_en": "Big Koala",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Master of Oz"
+    },
+    {
+      "id": "fusion-008",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Karbonala Guerreiro",
+        "passcode": 54541900,
+        "name": "Guerreiro Karbonala",
+        "name_en": "Karbonala Warrior",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "M-Warrior #1",
+          "passcode": 56342351,
+          "name": "Guerreiro M Nº1",
+          "name_en": "M-Warrior #1",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "M-Warrior #2",
+          "passcode": 92731455,
+          "name": "Guerreiro M Nº2",
+          "name_en": "M-Warrior #2",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Karbonala Warrior"
+    },
+    {
+      "id": "fusion-009",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Paladino Negro",
+        "passcode": 98502113,
+        "name": "Paladino Negro",
+        "name_en": "Dark Paladin",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Mago Negro",
+          "passcode": 36996508,
+          "name": "Mago Negro",
+          "name_en": "",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Buster Blader (Cavaleiro do Dragão)",
+          "passcode": 78193831,
+          "name": "Blader Notável",
+          "name_en": "Buster Blader",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Dark Paladin"
+    },
+    {
+      "id": "fusion-010",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Guerreiro Foguete",
+        "passcode": 30860696,
+        "name": "Guerreiro Foguete",
+        "name_en": "Rocket Warrior",
+        "type": 33,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Lady Dragão Guerreira D.",
+          "passcode": 67511500,
+          "name": "Lady of D.",
+          "name_en": "Lady of D.",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "O Furioso Mortar Dragon",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "sem equivalente oficial"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "invalid",
+      "issues": [
+        "resultado não é Monstro de Fusão no catálogo",
+        "material não resolvido: O Furioso Mortar Dragon — sem equivalente oficial"
+      ],
+      "notes": "Rocket Warrior (anime)"
+    },
+    {
+      "id": "fusion-011",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão de Fogo Negro",
+        "passcode": 17881964,
+        "name": "Dragão do Fogo Negro",
+        "name_en": "Darkfire Dragon",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Dragão Negro de Olhos Vermelhos",
+          "passcode": 74677422,
+          "name": "Dragão Negro de Olhos Vermelhos",
+          "name_en": "Red-Eyes Black Dragon",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Senhor das Chamas",
+          "passcode": 41089128,
+          "name": "Senhor das Chamas",
+          "name_en": "Flame Ruler",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Darkfire Dragon"
+    },
+    {
+      "id": "fusion-012",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão Metálico Raro",
+        "passcode": 25236056,
+        "name": "Dragão Metal Raro",
+        "name_en": "Rare Metal Dragon",
+        "type": 33554465,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Dragão Bizarro Menor",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "sem equivalente oficial"
+        },
+        {
+          "input": "Dragão Metálico",
+          "passcode": 9293977,
+          "name": "Dragão de Metal",
+          "name_en": "Metal Dragon",
+          "type": 65,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "invalid",
+      "issues": [
+        "resultado não é Monstro de Fusão no catálogo",
+        "material não resolvido: Dragão Bizarro Menor — sem equivalente oficial"
+      ],
+      "notes": "Rare Metal Dragon"
+    },
+    {
+      "id": "fusion-013",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Dragão Caveira Demoníaco",
+        "passcode": 66235877,
+        "name": "Demônio Dragão Caveira",
+        "name_en": "Fiend Skull Dragon",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Cave Summoned Skull / Caveira Invocada",
+          "passcode": 70781052,
+          "name": "Caveira Invocada",
+          "name_en": "Summoned Skull",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Demônio / Caveira",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "Material ambíguo do anime; Fiend Skull Dragon oficial usa Cave Dragon + Lesser Fiend."
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "partial",
+      "issues": [
+        "material não resolvido: Demônio / Caveira — Material ambíguo do anime; Fiend Skull Dragon oficial usa Cave Dragon + Lesser Fiend."
+      ],
+      "notes": "Fiend Skull Dragon (ref.)"
+    },
+    {
+      "id": "fusion-014",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Música, o Rei Místico",
+        "passcode": 56907389,
+        "name": "Rei Músico",
+        "name_en": "Musician King",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Lady da Feitiçaria",
+          "passcode": 17358176,
+          "name": "Lady da Fé",
+          "name_en": "Lady of Faith",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Witch of the Black Forest (ref.)",
+          "passcode": 78010363,
+          "name": "Bruxa da Floresta Negra",
+          "name_en": "Witch of the Black Forest",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Music the King (anime)"
+    },
+    {
+      "id": "fusion-015",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Homem-Alado das Chamas (Flame Wingman)",
+        "passcode": 35809262,
+        "name": "Homem-Alado das Chamas, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Flame Wingman",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Burstinatrix",
+          "passcode": 58932615,
+          "name": "Burstinatrix, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Burstinatrix",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Flame Wingman"
+    },
+    {
+      "id": "fusion-016",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Gigante do Trovão (Thunder Giant)",
+        "passcode": 61204971,
+        "name": "Gigante do Trovão, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Thunder Giant",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Sparkman",
+          "passcode": 20721928,
+          "name": "Sparkman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Sparkman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Clayman",
+          "passcode": 84327329,
+          "name": "Clayman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Clayman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Thunder Giant"
+    },
+    {
+      "id": "fusion-017",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Rampart Blaster",
+        "passcode": 47737087,
+        "name": "Disparador Destrutivo, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Rampart Blaster",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Burstinatrix",
+          "passcode": 58932615,
+          "name": "Burstinatrix, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Burstinatrix",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Clayman",
+          "passcode": 84327329,
+          "name": "Clayman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Clayman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Rampart Blaster"
+    },
+    {
+      "id": "fusion-018",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Tempest",
+        "passcode": 83121692,
+        "name": "Temporal, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Tempest",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Sparkman",
+          "passcode": 20721928,
+          "name": "Sparkman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Sparkman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bubbleman",
+          "passcode": 79979666,
+          "name": "Homem Bolha, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bubbleman",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Tempest"
+    },
+    {
+      "id": "fusion-019",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Steam Healer",
+        "passcode": 81197327,
+        "name": "Curandeiro a Vapor, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Steam Healer",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Burstinatrix",
+          "passcode": 58932615,
+          "name": "Burstinatrix, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Burstinatrix",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bubbleman",
+          "passcode": 79979666,
+          "name": "Homem Bolha, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bubbleman",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Steam Healer"
+    },
+    {
+      "id": "fusion-020",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Wildedge",
+        "passcode": 10526791,
+        "name": "Elemental HERO Wildedge",
+        "name_en": "Elemental HERO Wildedge",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Wildheart",
+          "passcode": 86188410,
+          "name": "Coração Selvagem, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Wildheart",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bladedge",
+          "passcode": 59793705,
+          "name": "Lâmina Afiada, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bladedge",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Wildedge"
+    },
+    {
+      "id": "fusion-021",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Homem-Alado Selvagem (Wild Wingman)",
+        "passcode": 55615891,
+        "name": "Homem-Alado Selvagem, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Wild Wingman",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Wildheart",
+          "passcode": 86188410,
+          "name": "Coração Selvagem, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Wildheart",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Wild Wingman"
+    },
+    {
+      "id": "fusion-022",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Mariner",
+        "passcode": 14225239,
+        "name": "Marítimo, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Mariner",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Bubbleman",
+          "passcode": 79979666,
+          "name": "Homem Bolha, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bubbleman",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Mariner"
+    },
+    {
+      "id": "fusion-023",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Mudballman",
+        "passcode": 52031567,
+        "name": "Elemental HERO Mudballman",
+        "name_en": "Elemental HERO Mudballman",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Bubbleman",
+          "passcode": 79979666,
+          "name": "Homem Bolha, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bubbleman",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Clayman",
+          "passcode": 84327329,
+          "name": "Clayman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Clayman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Mudballman"
+    },
+    {
+      "id": "fusion-024",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Electrum",
+        "passcode": 29343734,
+        "name": "Eletro, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Electrum",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Burstinatrix",
+          "passcode": 58932615,
+          "name": "Burstinatrix, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Burstinatrix",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Clayman",
+          "passcode": 84327329,
+          "name": "Clayman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Clayman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bubbleman",
+          "passcode": 79979666,
+          "name": "Homem Bolha, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bubbleman",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Electrum (4 materiais)"
+    },
+    {
+      "id": "fusion-025",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Shining Flare Wingman",
+        "passcode": 25366484,
+        "name": "Homem-Alado da Chama Brilhante, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Shining Flare Wingman",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Flame Wingman",
+          "passcode": 35809262,
+          "name": "Homem-Alado das Chamas, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Flame Wingman",
+          "type": 97,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Sparkman",
+          "passcode": 20721928,
+          "name": "Sparkman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Sparkman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Shining Flare Wingman"
+    },
+    {
+      "id": "fusion-026",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Shining Phoenix Enforcer",
+        "passcode": 88820235,
+        "name": "Elemental HERO Shining Phoenix Enforcer",
+        "name_en": "Elemental HERO Shining Phoenix Enforcer",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Phoenix Enforcer (fusão)",
+          "passcode": 41436536,
+          "name": "Elemental HERO Phoenix Enforcer",
+          "name_en": "Elemental HERO Phoenix Enforcer",
+          "type": 97,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Sparkman",
+          "passcode": 20721928,
+          "name": "Sparkman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Sparkman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "referência GX"
+    },
+    {
+      "id": "fusion-027",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Phoenix Enforcer",
+        "passcode": 41436536,
+        "name": "Elemental HERO Phoenix Enforcer",
+        "name_en": "Elemental HERO Phoenix Enforcer",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Avian",
+          "passcode": 21844576,
+          "name": "Aviário, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Avian",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Bladedge",
+          "passcode": 59793705,
+          "name": "Lâmina Afiada, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Bladedge",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Phoenix Enforcer"
+    },
+    {
+      "id": "fusion-028",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Darkbright",
+        "passcode": 41517968,
+        "name": "Claroscuro, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Darkbright",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Sparkman",
+          "passcode": 20721928,
+          "name": "Sparkman, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Sparkman",
+          "type": 17,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Necroshade",
+          "passcode": 89252153,
+          "name": "Necrosombra, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Necroshade",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Fusão (Dark Fusion/ref.)",
+        "passcode": 94820406,
+        "name": "Fusão Negra",
+        "name_en": "Dark Fusion",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Darkbright"
+    },
+    {
+      "id": "fusion-029",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Necroid Shaman",
+        "passcode": 81003500,
+        "name": "Xamã Necroide, o HERÓI do Elemento",
+        "name_en": "Elemental HERO Necroid Shaman",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Wildheart",
+          "passcode": 86188410,
+          "name": "Coração Selvagem, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Wildheart",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Necroshade",
+          "passcode": 89252153,
+          "name": "Necrosombra, o HERÓI do Elemento",
+          "name_en": "Elemental HERO Necroshade",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Fusão (Dark Fusion/ref.)",
+        "passcode": 94820406,
+        "name": "Fusão Negra",
+        "name_en": "Dark Fusion",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Elemental HERO Necroid Shaman"
+    },
+    {
+      "id": "fusion-030",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Cyber Twin Dragon",
+        "passcode": 74157028,
+        "name": "Dragão Gêmeo Cibernético",
+        "name_en": "Cyber Twin Dragon",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Cyber Dragon",
+          "passcode": 70095154,
+          "name": "Dragão Cibernético",
+          "name_en": "Cyber Dragon",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Cyber Dragon",
+          "passcode": 70095154,
+          "name": "Dragão Cibernético",
+          "name_en": "Cyber Dragon",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Cyber Twin Dragon"
+    },
+    {
+      "id": "fusion-031",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Cyber End Dragon",
+        "passcode": 1546123,
+        "name": "Dragão Final Cibernético",
+        "name_en": "Cyber End Dragon",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Cyber Dragon",
+          "passcode": 70095154,
+          "name": "Dragão Cibernético",
+          "name_en": "Cyber Dragon",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Cyber Dragon",
+          "passcode": 70095154,
+          "name": "Dragão Cibernético",
+          "name_en": "Cyber Dragon",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Cyber Dragon",
+          "passcode": 70095154,
+          "name": "Dragão Cibernético",
+          "name_en": "Cyber Dragon",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Cyber End Dragon"
+    },
+    {
+      "id": "fusion-032",
+      "type": "fusion",
+      "era": "GX",
+      "result": {
+        "input": "Chimeratech Overdragon",
+        "passcode": 64599569,
+        "name": "Superdragão Quimeratech",
+        "name_en": "Chimeratech Overdragon",
+        "type": 97,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Cyber Dragon + máquinas (variável)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "Material variável de Chimeratech Overdragon; tratado como regra especial do jogo."
+        }
+      ],
+      "spell": {
+        "input": "Polimerização / Super/Overload",
+        "passcode": null,
+        "status": "unresolved",
+        "reason": "Chimeratech usa Overload Fusion/Power Bond, não uma única magia fixa."
+      },
+      "status": "partial",
+      "issues": [
+        "material não resolvido: Cyber Dragon + máquinas (variável) — Material variável de Chimeratech Overdragon; tratado como regra especial do jogo."
+      ],
+      "notes": "Chimeratech Overdragon"
+    },
+    {
+      "id": "fusion-033",
+      "type": "fusion",
+      "era": "DM",
+      "result": {
+        "input": "Sanwitch",
+        "passcode": 53539634,
+        "name": "Sanwitch",
+        "name_en": "Sanwitch",
+        "type": 65,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "Sangan",
+          "passcode": 26202165,
+          "name": "Sangan",
+          "name_en": "Sangan",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        },
+        {
+          "input": "Witch of the Black Forest",
+          "passcode": 78010363,
+          "name": "Bruxa da Floresta Negra",
+          "name_en": "Witch of the Black Forest",
+          "type": 33,
+          "status": "resolved",
+          "method": "alias"
+        }
+      ],
+      "spell": {
+        "input": "Polimerização",
+        "passcode": 24094653,
+        "name": "Polimerização",
+        "name_en": "Polymerization",
+        "type": 2,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Sanwitch"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "ritual-001",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Renunciado",
+        "passcode": 64631466,
+        "name": "Renunciado",
+        "name_en": "Relinquished",
+        "type": 161,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual de Ilusão Negra",
+        "passcode": 41426869,
+        "name": "Ritual de Ilusão Negra",
+        "name_en": "Black Illusion Ritual",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Relinquished"
+    },
+    {
+      "id": "ritual-002",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Soldado do Lustro Negro",
+        "passcode": 5405694,
+        "name": "Soldado do Lustro Negro",
+        "name_en": "Black Luster Soldier",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual do Soldado Lustro Negro",
+        "passcode": 55761792,
+        "name": "Ritual do Lustro Negro",
+        "name_en": "Black Luster Ritual",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Black Luster Soldier"
+    },
+    {
+      "id": "ritual-003",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Mago do Caos Negro",
+        "passcode": 30208479,
+        "name": "Mago do Caos das Trevas",
+        "name_en": "Magician of Black Chaos",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual da Magia Negra",
+        "passcode": 76792184,
+        "name": "Ritual de Magia Negra",
+        "name_en": "Black Magic Ritual",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Magician of Black Chaos"
+    },
+    {
+      "id": "ritual-004",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Zera, o Mante",
+        "passcode": 69123138,
+        "name": "Zera, o Mante",
+        "name_en": "Zera the Mant",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual de Zera",
+        "passcode": 81756897,
+        "name": "Ritual de Zera",
+        "name_en": "Zera Ritual",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Zera the Mant"
+    },
+    {
+      "id": "ritual-005",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Sengenjin",
+        "passcode": 76232340,
+        "name": "Sengenjin",
+        "name_en": "Sengenjin",
+        "type": 17,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Portão do Milênio / Ritual Sengenjin",
+        "passcode": null,
+        "status": "unresolved",
+        "reason": "Sengenjin não tem ritual oficial no OCG/TCG; receita do anime/jogo."
+      },
+      "status": "invalid",
+      "issues": [
+        "resultado não é Monstro de Ritual no catálogo",
+        "magia de ritual não resolvida"
+      ],
+      "notes": "Sengenjin"
+    },
+    {
+      "id": "ritual-006",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Chakura",
+        "passcode": 65393205,
+        "name": "Chakra",
+        "name_en": "Chakra",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ressurreição de Chakra",
+        "passcode": 39399168,
+        "name": "Ressurreição de Chakra",
+        "name_en": "Resurrection of Chakra",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Chakra"
+    },
+    {
+      "id": "ritual-007",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Garma, a Serpente",
+        "passcode": 90844184,
+        "name": "Garma Sword",
+        "name_en": "Garma Sword",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Turtle Oath / Pacto",
+        "passcode": 76806714,
+        "name": "Juramento da Tartaruga",
+        "name_en": "Turtle Oath",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Javelin Beetle Pact"
+    },
+    {
+      "id": "ritual-008",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Hambúrguer Faminto",
+        "passcode": 30243636,
+        "name": "Hambúrguer Esfomeado",
+        "name_en": "Hungry Burger",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Receita de Hambúrguer",
+        "passcode": 80811661,
+        "name": "Receita do Hambúrguer",
+        "name_en": "Hamburger Recipe",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Hungry Burger"
+    },
+    {
+      "id": "ritual-009",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Fortaleza da Baleia",
+        "passcode": 62337487,
+        "name": "Baleia Fortaleza",
+        "name_en": "Fortress Whale",
+        "type": 129,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Fortress Whale's Oath",
+        "passcode": 77454922,
+        "name": "Juramento da Baleia Fortaleza",
+        "name_en": "Fortress Whale's Oath",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Fortress Whale"
+    },
+    {
+      "id": "ritual-010",
+      "type": "ritual",
+      "era": "DM",
+      "result": {
+        "input": "Performance da Espada",
+        "passcode": 4849037,
+        "name": "Performance da Espada",
+        "name_en": "Performance of Sword",
+        "type": 129,
+        "status": "resolved",
+        "method": "catalog"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Commencement Dance",
+        "passcode": 43417563,
+        "name": "Dança do Começo",
+        "name_en": "Commencement Dance",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Performance of Sword"
+    },
+    {
+      "id": "ritual-011",
+      "type": "ritual",
+      "era": "DM/GX",
+      "result": {
+        "input": "Shinato, Rei de um Plano Superior",
+        "passcode": 86327225,
+        "name": "Shinato, Rei de um Plano Superior",
+        "name_en": "Shinato, King of a Higher Plane",
+        "type": 161,
+        "status": "resolved",
+        "method": "catalog"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Arca de Shinato",
+        "passcode": 60365591,
+        "name": "Arca de Shinato",
+        "name_en": "Shinato's Ark",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Shinato, King of a Higher Plane"
+    },
+    {
+      "id": "ritual-012",
+      "type": "ritual",
+      "era": "GX",
+      "result": {
+        "input": "Reshef, o Destruidor",
+        "passcode": 62420419,
+        "name": "Reshef, o Ser das Trevas",
+        "name_en": "Reshef the Dark Being",
+        "type": 161,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual Final da Aniquilação",
+        "passcode": 60369732,
+        "name": "Ritual Final dos Anciãos",
+        "name_en": "Final Ritual of the Ancients",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Reshef the Dark Being"
+    },
+    {
+      "id": "ritual-013",
+      "type": "ritual",
+      "era": "GX",
+      "result": {
+        "input": "Garlandolf, Rei da Destruição",
+        "passcode": 30646525,
+        "name": "Garlandolf, King of Destruction",
+        "name_en": "Garlandolf, King of Destruction",
+        "type": 161,
+        "status": "resolved",
+        "method": "catalog"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual da Destruição",
+        "passcode": 52913738,
+        "name": "Ritual of Destruction",
+        "name_en": "Ritual of Destruction",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Garlandolf, King of Destruction"
+    },
+    {
+      "id": "ritual-014",
+      "type": "ritual",
+      "era": "GX",
+      "result": {
+        "input": "Licantropo",
+        "passcode": 84385264,
+        "name": "Lycanthrope",
+        "name_en": "Lycanthrope",
+        "type": 161,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Contrato com o Abismo",
+        "passcode": 69035382,
+        "name": "Contrato com o Abismo",
+        "name_en": "Contract with the Abyss",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Lycanthrope"
+    },
+    {
+      "id": "ritual-015",
+      "type": "ritual",
+      "era": "GX",
+      "result": {
+        "input": "Paladino de Magia Negra",
+        "passcode": 71408082,
+        "name": "Paladino do Dragão Negro",
+        "name_en": "Paladin of Dark Dragon",
+        "type": 161,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "materials": [
+        {
+          "input": "(Tributos conforme ritual)",
+          "passcode": null,
+          "status": "unresolved",
+          "reason": "não encontrado no catálogo nem nos aliases"
+        }
+      ],
+      "spell": {
+        "input": "Ritual do Cavaleiro",
+        "passcode": 18803791,
+        "name": "Ritual do Dragão Negro",
+        "name_en": "Dark Dragon Ritual",
+        "type": 130,
+        "status": "resolved",
+        "method": "alias"
+      },
+      "status": "valid",
+      "issues": [],
+      "notes": "Paladin of Dark Dragon (ref.)"
+    }
+  ]
+}

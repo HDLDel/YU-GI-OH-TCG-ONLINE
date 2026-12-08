@@ -1,0 +1,60 @@
+[
+  {
+    "proposed_passcode": 900000001,
+    "name": "Armadilha do Alçapão",
+    "name_en": "Pitfall",
+    "note": "Armadilha do anime, sem equivalente OCG/TCG.",
+    "sources": [
+      "cartascaseiras_yugioh_classicas_todas/Armadilha do Alçapão.png",
+      "cartascaseiras_yugioh_modernas_todas/Armadilha do Alçapão.png"
+    ],
+    "has_data": false,
+    "data": null
+  },
+  {
+    "proposed_passcode": 900000002,
+    "name": "Garra Maligna",
+    "name_en": "Dark Claw",
+    "note": "Magia de Equipamento do anime, sem equivalente OCG/TCG.",
+    "sources": [
+      "cartascaseiras_yugioh_classicas_todas/Garra Maligna.png"
+    ],
+    "has_data": false,
+    "data": null
+  },
+  {
+    "proposed_passcode": 900000003,
+    "name": "Lança-Bolhas",
+    "name_en": "Bubble Shooter",
+    "note": "Magia do anime, sem equivalente OCG/TCG.",
+    "sources": [
+      "cartascaseiras_yugioh_classicas_todas/Lança-Bolhas.png",
+      "cartascaseiras_yugioh_modernas_todas/Lança-Bolhas.png"
+    ],
+    "has_data": false,
+    "data": null
+  },
+  {
+    "proposed_passcode": 900000004,
+    "name": "Martelo Mágico",
+    "name_en": "Magic Hammer",
+    "note": "Magia do anime, sem equivalente OCG/TCG.",
+    "sources": [
+      "cartascaseiras_yugioh_classicas_todas/Martelo Mágico.png",
+      "cartascaseiras_yugioh_modernas_todas/Martelo Mágico.png"
+    ],
+    "has_data": false,
+    "data": null
+  },
+  {
+    "proposed_passcode": 900000005,
+    "name": "Parede de Fogo",
+    "name_en": "Wall of Fire",
+    "note": "Armadilha do anime, sem equivalente OCG/TCG.",
+    "sources": [
+      "cartascaseiras_yugioh_classicas_todas/Parede de Fogo.png"
+    ],
+    "has_data": false,
+    "data": null
+  }
+]

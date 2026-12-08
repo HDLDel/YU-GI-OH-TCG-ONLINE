@@ -1,0 +1,156 @@
+{
+  "description": "Mapa de reparo dos nomes corrompidos do Cartas Caseiras",
+  "source": "Derivado por alinhamento com os nomes oficiais em PT",
+  "candidates": {
+    "U+255E": {
+      "char": "╞",
+      "candidates": [
+        "ã"
+      ]
+    },
+    "U+0417": {
+      "char": "З",
+      "candidates": [
+        "ç"
+      ]
+    },
+    "U+0437": {
+      "char": "з",
+      "candidates": [
+        "ç",
+        "º"
+      ]
+    },
+    "U+03B1": {
+      "char": "α",
+      "candidates": [
+        "Ó"
+      ]
+    },
+    "U+0431": {
+      "char": "б",
+      "candidates": [
+        "í",
+        "Í"
+      ]
+    },
+    "U+0430": {
+      "char": "а",
+      "candidates": [
+        "á"
+      ]
+    },
+    "U+0440": {
+      "char": "р",
+      "candidates": [
+        "Ó",
+        "ó"
+      ]
+    },
+    "U+0432": {
+      "char": "в",
+      "candidates": [
+        "ó",
+        "o"
+      ]
+    },
+    "U+0412": {
+      "char": "В",
+      "candidates": [
+        "é"
+      ]
+    },
+    "U+0413": {
+      "char": "Г",
+      "candidates": [
+        "â"
+      ]
+    },
+    "U+0433": {
+      "char": "г",
+      "candidates": [
+        "ú"
+      ]
+    },
+    "U+0423": {
+      "char": "У",
+      "candidates": [
+        "ô"
+      ]
+    },
+    "U+0418": {
+      "char": "И",
+      "candidates": [
+        "ê"
+      ]
+    },
+    "U+0421": {
+      "char": "С",
+      "candidates": [
+        "Ç"
+      ]
+    },
+    "U+03A3": {
+      "char": "Σ",
+      "candidates": [
+        "õ"
+      ]
+    },
+    "U+2561": {
+      "char": "╡",
+      "candidates": [
+        "Á",
+        "á"
+      ]
+    },
+    "U+2553": {
+      "char": "╓",
+      "candidates": [
+        "Í",
+        "í"
+      ]
+    },
+    "U+2562": {
+      "char": "╢",
+      "candidates": [
+        "Â"
+      ]
+    },
+    "U+0444": {
+      "char": "ф",
+      "candidates": [
+        "õ"
+      ]
+    },
+    "U+0398": {
+      "char": "Θ",
+      "candidates": [
+        "Ú"
+      ]
+    },
+    "U+0415": {
+      "char": "Е",
+      "candidates": [
+        "à"
+      ]
+    },
+    "U+0420": {
+      "char": "Р",
+      "candidates": [
+        "É"
+      ]
+    },
+    "U+0449": {
+      "char": "щ",
+      "candidates": [
+        "Ú"
+      ]
+    },
+    "U+2565": {
+      "char": "╥",
+      "candidates": [
+        "Ê"
+      ]
+    }
+  }
+}

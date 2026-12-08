@@ -1,0 +1,31 @@
+Visão geral
+Seria um simulador manual (não automático): o jogo não “impõe” as regras do Yu-Gi-Oh, ele só fornece o campo, as cartas e sincroniza o que cada jogador faz. Cada um joga no seu PC; um servidor (LAN ou VPS) mantém os dois lados iguais.
+1) Entrar na partida
+- LAN: um jogador roda o servidor no PC dele e passa o IP (ex.: ws://192.168.x.x:3000). O outro conecta.
+- VPS: o servidor fica online num endereço fixo (ex.: wss://seuservidor); os dois conectam na mesma sala.
+- Quando os 2 estiverem na sala, a partida começa.
+2) Preparação
+- Cada jogador escolhe um deck (pacote de cartas/imagens).
+- O servidor embaralha os decks (sorteio no servidor, não no cliente).
+- Cada um compra 5 cartas.
+- Privacidade: você vê sua mão; o oponente vê só o verso/quantidade de cartas na sua mão e no seu deck.
+3) Como se joga (no dia a dia)
+- Tela com o campo clássico (DM/GX): 5 zonas de Monstro, 5 de Magia/Armadilha, Zona de Campo, Deck, Extra, Cemitério, Banidas — espelhado para os dois lados — e LP (8000).
+- Você faz as jogadas arrastando as cartas:
+- comprar do deck / embaralhar
+- colocar monstro em ATK, DEF ou virado para baixo
+- setar/ativar magia ou armadilha
+- virar carta, mudar posição
+- mover para Cemitério, Banidas, voltar para mão/deck etc.
+- adicionar contadores/fichas (quando precisar)
+- Botões de apoio: próxima fase, encerrar turno, moeda, dado, desistir.
+- LP é ajustado manualmente (+/-) pelos jogadores.
+- Há log de ações e chat para combinar jogadas.
+4) Sincronização (o papel do servidor)
+- Cada ação que você faz vira uma mensagem para o servidor.
+- O servidor valida o básico (ex.: carta é sua, zona existe), aplica no “estado oficial” da partida e envia a atualização para os dois PCs.
+- Resultado: os dois veem o mesmo campo/LP em tempo real. Se alguém cair e reconectar, recebe o estado atual da partida.
+5) Fim da partida
+- Termina quando um jogador chega a 0 LP, desiste, ou quando vocês decidirem (ex.: deck-out). Como é manual, a condição pode ser combinada no chat.
+- Dá para reiniciar a sala e começar outro duelo.
+Resumindo: funciona como uma “mesa virtual” de Yu-Gi-Oh sincronizada pela internet/LAN — vocês controlam as cartas, e o servidor só garante que o que um faz apareça corretamente no PC do outro.

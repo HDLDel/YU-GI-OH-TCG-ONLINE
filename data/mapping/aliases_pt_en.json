@@ -1,0 +1,1231 @@
+{
+  "version": 1,
+  "description": "Aliases PT -> nome oficial para cartas que o matching automatico nao resolveu ou resolveu com baixa confianca. Cada entrada foi revisada manualmente contra o catalogo.",
+  "aliases": {
+    "abelha blindada": {
+      "match": "Abelha Blindada",
+      "target": "Armored Bee",
+      "passcode": 86915847,
+      "official_name_en": "Armored Bee",
+      "source": "manual-verified"
+    },
+    "absorvedor de elemento": {
+      "match": "Absorvedor de Elemento",
+      "target": "Elemental Absorber",
+      "passcode": 94253609,
+      "official_name_en": "Elemental Absorber",
+      "source": "manual-verified"
+    },
+    "aranha karakuri": {
+      "match": "Aranha Karakuri",
+      "target": "Karakuri Spider",
+      "passcode": 45688586,
+      "official_name_en": "Karakuri Spider",
+      "source": "manual-verified"
+    },
+    "boneco de isca": {
+      "match": "Boneco de Isca",
+      "target": "Bait Doll",
+      "passcode": 7165085,
+      "official_name_en": "Bait Doll",
+      "source": "manual-verified"
+    },
+    "bumerangue ciclonico": {
+      "match": "Bumerangue Ciclônico",
+      "target": "Cyclone Boomerang",
+      "passcode": 29612557,
+      "official_name_en": "Cyclone Boomerang",
+      "source": "manual-verified"
+    },
+    "ciberouroboros": {
+      "match": "Ciberouroboros",
+      "target": "Cyber Ouroboros",
+      "passcode": 30042158,
+      "official_name_en": "Cyber Ouroboros",
+      "source": "manual-verified"
+    },
+    "cibersoldado do mundo das trevas": {
+      "match": "Cibersoldado do Mundo das Trevas",
+      "target": "Cyber Soldier of Darkworld",
+      "passcode": 75559356,
+      "official_name_en": "Cyber Soldier of Darkworld",
+      "source": "manual-verified"
+    },
+    "coalo coala": {
+      "match": "Coalo-Coala",
+      "target": "Koalo-Koala",
+      "passcode": 7243511,
+      "official_name_en": "Koalo-Koala",
+      "source": "manual-verified"
+    },
+    "comando da divindade serpente": {
+      "match": "Comando da Divindade Serpente",
+      "target": "Snake Deity's Command",
+      "passcode": 80678380,
+      "official_name_en": "Snake Deity's Command",
+      "source": "manual-verified"
+    },
+    "disparo de peconha": {
+      "match": "Disparo de Peçonha",
+      "target": "Venom Shot",
+      "passcode": 60728397,
+      "official_name_en": "Venom Shot",
+      "source": "manual-verified"
+    },
+    "dragao da barreira ciber": {
+      "match": "Dragão da barreira ciber",
+      "target": "Cyber Barrier Dragon",
+      "passcode": 68774379,
+      "official_name_en": "Cyber Barrier Dragon",
+      "source": "manual-verified"
+    },
+    "fatiador vulcanico": {
+      "match": "Fatiador Vulcânico",
+      "target": "Volcanic Slicer",
+      "passcode": 17415895,
+      "official_name_en": "Volcanic Slicer",
+      "source": "manual-verified"
+    },
+    "forca arcana 0 o louco": {
+      "match": "Força Arcana 0 - O Louco",
+      "target": "Força Arcana 0 - O Tolo",
+      "passcode": 62892347,
+      "official_name_en": "Arcana Force 0 - The Fool",
+      "source": "manual-verified"
+    },
+    "heroi maligno gaia negro": {
+      "match": "HERÓI Maligno Gaia Negro",
+      "target": "HERÓI Maligno Gaia das Trevas",
+      "passcode": 58332301,
+      "official_name_en": "Evil HERO Dark Gaia",
+      "source": "manual-verified"
+    },
+    "imperatriz louva a deus": {
+      "match": "Imperatriz Louva-a-Deus",
+      "target": "Louva-a-deus Imperadora",
+      "passcode": 58818411,
+      "official_name_en": "Empress Mantis",
+      "source": "manual-verified"
+    },
+    "inversao de limite": {
+      "match": "Inversão de Limite",
+      "target": "Limit Reverse",
+      "passcode": 27551,
+      "official_name_en": "Limit Reverse",
+      "source": "manual-verified"
+    },
+    "joe homem passaro veloz": {
+      "match": "Joe, Homem-Pássaro Veloz",
+      "target": "Swift Birdman Joe",
+      "passcode": 81896370,
+      "official_name_en": "Swift Birdman Joe",
+      "source": "manual-verified"
+    },
+    "luz do elfo": {
+      "match": "Luz do Elfo",
+      "target": "Elf's Light",
+      "passcode": 39897277,
+      "official_name_en": "Elf's Light",
+      "source": "manual-verified"
+    },
+    "mago de brinquedo": {
+      "match": "Mago de Brinquedo",
+      "target": "Toy Magician",
+      "passcode": 58132856,
+      "official_name_en": "Toy Magician",
+      "source": "manual-verified"
+    },
+    "maquina de absorcao vital": {
+      "match": "Máquina de Absorção Vital",
+      "target": "Life Absorbing Machine",
+      "passcode": 14318794,
+      "official_name_en": "Life Absorbing Machine",
+      "source": "manual-verified"
+    },
+    "nuviano nuvem de veneno": {
+      "match": "Nuviano - Nuvem de Veneno",
+      "target": "Cloudian - Poison Cloud",
+      "passcode": 83982270,
+      "official_name_en": "Cloudian - Poison Cloud",
+      "source": "manual-verified"
+    },
+    "parede dimensional": {
+      "match": "Parede Dimensional",
+      "target": "Barreira Dimensional",
+      "passcode": 67095270,
+      "official_name_en": "Dimension Wall",
+      "source": "manual-verified"
+    },
+    "presas de emboscada": {
+      "match": "Presas de Emboscada",
+      "target": "Ambush Fangs",
+      "passcode": 77972406,
+      "official_name_en": "Ambush Fangs",
+      "source": "manual-verified"
+    },
+    "presente do elfo mistico": {
+      "match": "Presente do Elfo Místico",
+      "target": "Presente da Elfa Mística",
+      "passcode": 98299011,
+      "official_name_en": "Gift of The Mystical Elf",
+      "source": "manual-verified"
+    },
+    "pantano peconha": {
+      "match": "Pântano Peçonha",
+      "target": "Venom Swamp",
+      "passcode": 54306223,
+      "official_name_en": "Venom Swamp",
+      "source": "manual-verified"
+    },
+    "queimadura da peconha": {
+      "match": "Queimadura da Peçonha",
+      "target": "Venom Burn",
+      "passcode": 4466015,
+      "official_name_en": "Venom Burn",
+      "source": "manual-verified"
+    },
+    "retorno de uma dimensao diferente": {
+      "match": "Retorno de uma Dimensão Diferente",
+      "target": "Retorno de uma Outra Dimensão",
+      "passcode": 27174286,
+      "official_name_en": "Return from the Different Dimension",
+      "source": "manual-verified"
+    },
+    "serpente da peconha": {
+      "match": "Serpente da Peçonha",
+      "target": "Venom Serpent",
+      "passcode": 36278828,
+      "official_name_en": "Venom Serpent",
+      "source": "manual-verified"
+    },
+    "servente do coveiro": {
+      "match": "Servente do Coveiro",
+      "target": "Servo do Coveiro",
+      "passcode": 16762927,
+      "official_name_en": "Gravekeeper's Servant",
+      "source": "manual-verified"
+    },
+    "tropecando": {
+      "match": "Tropeçando",
+      "target": "Tropeçar",
+      "passcode": 34646691,
+      "official_name_en": "Stumbling",
+      "source": "manual-verified"
+    },
+    "antigo primata escarlate": {
+      "match": "Antigo Primata Escarlate",
+      "target": "Ancient Crimson Ape",
+      "passcode": 50781944,
+      "official_name_en": "Ancient Crimson Ape",
+      "source": "manual-verified"
+    },
+    "aztekipede a lagarta guerreira": {
+      "match": "Aztekipede, a lagarta guerreira",
+      "target": "Aztekipede, a Lombriga Guerreira",
+      "passcode": 75081613,
+      "official_name_en": "Aztekipede, the Worm Warrior",
+      "source": "manual-verified"
+    },
+    "besta de superliga metalica raptinus": {
+      "match": "Besta de Superliga Metálica Raptinus",
+      "target": "Superalloy Beast Raptinus",
+      "passcode": 64463828,
+      "official_name_en": "Superalloy Beast Raptinus",
+      "source": "manual-verified"
+    },
+    "besta fantasma asa cruzada": {
+      "match": "Besta Fantasma Asa-Cruzada",
+      "target": "Phantom Beast Cross-Wing",
+      "passcode": 71181155,
+      "official_name_en": "Phantom Beast Cross-Wing",
+      "source": "manual-verified"
+    },
+    "besta fantasma pegaso trovao": {
+      "match": "Besta Fantasma Pégaso-Trovão",
+      "target": "Phantom Beast Thunder-Pegasus",
+      "passcode": 34961968,
+      "official_name_en": "Phantom Beast Thunder-Pegasus",
+      "source": "manual-verified"
+    },
+    "capitao gold o heroi do elemento": {
+      "match": "Capitão Gold, o HERÓI do Elemento",
+      "target": "Elemental HERO Captain Gold",
+      "passcode": 80908502,
+      "official_name_en": "Elemental HERO Captain Gold",
+      "source": "manual-verified"
+    },
+    "castigador relampago": {
+      "match": "Castigador Relâmpago",
+      "target": "Lightning Punisher",
+      "passcode": 45023678,
+      "official_name_en": "Lightning Punisher",
+      "source": "manual-verified"
+    },
+    "disparo de pena": {
+      "match": "Disparo de Pena",
+      "target": "Feather Shot",
+      "passcode": 19394153,
+      "official_name_en": "Feather Shot",
+      "source": "manual-verified"
+    },
+    "dragao voltech supereletromagnetico": {
+      "match": "Dragão Voltech Supereletromagnético",
+      "target": "Super-Electromagnetic Voltech Dragon",
+      "passcode": 20529766,
+      "official_name_en": "Super-Electromagnetic Voltech Dragon",
+      "source": "manual-verified"
+    },
+    "ejetor de cards": {
+      "match": "Ejetor de Cards",
+      "target": "Card Ejector",
+      "passcode": 26701483,
+      "official_name_en": "Card Ejector",
+      "source": "manual-verified"
+    },
+    "flash o heroi do elemento": {
+      "match": "Flash, o HERÓI do Elemento",
+      "target": "Elemental HERO Flash",
+      "passcode": 69572169,
+      "official_name_en": "Elemental HERO Flash",
+      "source": "manual-verified"
+    },
+    "golpe da corrente": {
+      "match": "Golpe da Corrente",
+      "target": "Chain Strike",
+      "passcode": 91623717,
+      "official_name_en": "Chain Strike",
+      "source": "manual-verified"
+    },
+    "grande anciao tiki": {
+      "match": "Grande ancião tiki",
+      "target": "Grand Tiki Elder",
+      "passcode": 13676474,
+      "official_name_en": "Grand Tiki Elder",
+      "source": "manual-verified"
+    },
+    "guardiao fada": {
+      "match": "Guardião Fada",
+      "target": "Fairy Guardian",
+      "passcode": 22419772,
+      "official_name_en": "Fairy Guardian",
+      "source": "manual-verified"
+    },
+    "heroi do destino homem duplicado": {
+      "match": "HERÓI do Destino - Homem-Duplicado",
+      "target": "Destiny HERO - Double Dude",
+      "passcode": 28355718,
+      "official_name_en": "Destiny HERO - Double Dude",
+      "source": "manual-verified"
+    },
+    "invocacoes em cadeia": {
+      "match": "Invocações em Cadeia",
+      "target": "Corrente de Invocação",
+      "passcode": 9952083,
+      "official_name_en": "Chain Summoning",
+      "source": "manual-verified"
+    },
+    "mago do fogo rapido": {
+      "match": "Mago do Fogo Rápido",
+      "target": "Rapid-Fire Magician",
+      "passcode": 6337436,
+      "official_name_en": "Rapid-Fire Magician",
+      "source": "manual-verified"
+    },
+    "maldicao da realeza": {
+      "match": "Maldição da Realeza",
+      "target": "Maldição Real",
+      "passcode": 2926176,
+      "official_name_en": "Curse of Royal",
+      "source": "manual-verified"
+    },
+    "modulacao de nivel": {
+      "match": "Modulação de Nível",
+      "target": "Level Modulation",
+      "passcode": 61850482,
+      "official_name_en": "Level Modulation",
+      "source": "manual-verified"
+    },
+    "negligencia de insetos": {
+      "match": "Negligência de Insetos",
+      "target": "Descuido dos Insetos",
+      "passcode": 22991179,
+      "official_name_en": "Insect Neglect",
+      "source": "manual-verified"
+    },
+    "passaro furtivo": {
+      "match": "Pássaro Furtivo",
+      "target": "Pássaro Camuflado",
+      "passcode": 3510565,
+      "official_name_en": "Stealth Bird",
+      "source": "manual-verified"
+    },
+    "rallis o passaro estelar": {
+      "match": "Rallis, o Pássaro Estelar",
+      "target": "Rallis the Star Bird",
+      "passcode": 41382147,
+      "official_name_en": "Rallis the Star Bird",
+      "source": "manual-verified"
+    },
+    "recarga vulcanica": {
+      "match": "Recarga Vulcânica",
+      "target": "Volcanic Recharge",
+      "passcode": 33725271,
+      "official_name_en": "Volcanic Recharge",
+      "source": "manual-verified"
+    },
+    "revogar fusao": {
+      "match": "Revogar Fusão",
+      "target": "Desfusão",
+      "passcode": 95286165,
+      "official_name_en": "De-Fusion",
+      "source": "manual-verified"
+    },
+    "rompedor de armadura": {
+      "match": "Rompedor de Armadura",
+      "target": "Armor Breaker",
+      "passcode": 87798440,
+      "official_name_en": "Armor Breaker",
+      "source": "manual-verified"
+    },
+    "rosa regenerativa": {
+      "match": "Rosa Regenerativa",
+      "target": "Regenerating Rose",
+      "passcode": 31986288,
+      "official_name_en": "Regenerating Rose",
+      "source": "manual-verified"
+    },
+    "selo da perversidade": {
+      "match": "Selo da Perversidade",
+      "target": "Seal of Wickedness",
+      "passcode": 17874674,
+      "official_name_en": "Seal of Wickedness",
+      "source": "manual-verified"
+    },
+    "sereia encantadora": {
+      "match": "Sereia Encantadora",
+      "target": "Sereia Fascinante",
+      "passcode": 75376965,
+      "official_name_en": "Enchanting Mermaid",
+      "source": "manual-verified"
+    },
+    "titulo de cavaleiro": {
+      "match": "Título de Cavaleiro",
+      "target": "Knight's Title",
+      "passcode": 87210505,
+      "official_name_en": "Knight's Title",
+      "source": "manual-verified"
+    },
+    "unidade de geracao de fotons": {
+      "match": "Unidade de Geração de Fótons",
+      "target": "Photon Generator Unit",
+      "passcode": 66607691,
+      "official_name_en": "Photon Generator Unit",
+      "source": "manual-verified"
+    },
+    "unissapo": {
+      "match": "Unissapo",
+      "target": "Unifrog",
+      "passcode": 56052205,
+      "official_name_en": "Unifrog",
+      "source": "manual-verified"
+    },
+    "va embora patife": {
+      "match": "Vá Embora, Patife!",
+      "target": "Vai-te Embora, Tratante!",
+      "passcode": 20374520,
+      "official_name_en": "Begone, Knave!",
+      "source": "manual-verified"
+    },
+    "aerosol erradicador": {
+      "match": "Aerosol Erradicador",
+      "target": "Aerossol Erradicador",
+      "passcode": 94716515,
+      "official_name_en": "Eradicating Aerosol",
+      "source": "manual-reviewed"
+    },
+    "alma da pureza e da luz": {
+      "match": "Alma da Pureza e da Luz",
+      "target": "Soul of Purity and Light",
+      "passcode": 77527210,
+      "official_name_en": "Soul of Purity and Light",
+      "source": "manual-reviewed"
+    },
+    "ambulanceroide": {
+      "match": "Ambulanceroide",
+      "target": "Ambulânciroide",
+      "passcode": 36378213,
+      "official_name_en": "Ambulanceroid",
+      "source": "manual-reviewed"
+    },
+    "amizade radiante": {
+      "match": "Amizade Radiante",
+      "target": "Radiant Spirit",
+      "passcode": 12624008,
+      "official_name_en": "Radiant Spirit",
+      "source": "manual-reviewed"
+    },
+    "anjo o7": {
+      "match": "Anjo O7",
+      "target": "Angel O7",
+      "passcode": 56784842,
+      "official_name_en": "Angel O7",
+      "source": "manual-reviewed"
+    },
+    "ascensao da divindade serpente": {
+      "match": "Ascensão da Divindade Serpente",
+      "target": "Ascenção da Divindade Serpente",
+      "passcode": 16067089,
+      "official_name_en": "Rise of the Snake Deity",
+      "source": "manual-reviewed"
+    },
+    "bloqueador da destruicao": {
+      "match": "Bloqueador da Destruição",
+      "target": "Card Blocker",
+      "passcode": 42256406,
+      "official_name_en": "Card Blocker",
+      "source": "manual-reviewed"
+    },
+    "branquio negro": {
+      "match": "Branquio Negro",
+      "target": "Braquio Negro",
+      "passcode": 50896944,
+      "official_name_en": "Black Brachios",
+      "source": "manual-reviewed"
+    },
+    "branquio sauropod": {
+      "match": "Branquio Sauropod",
+      "target": "Bráquio Sauropod",
+      "passcode": 41753322,
+      "official_name_en": "Sauropod Brachion",
+      "source": "manual-reviewed"
+    },
+    "branquio raidus": {
+      "match": "Branquio-Raidus",
+      "target": "Braquio-raidus",
+      "passcode": 16507828,
+      "official_name_en": "Bracchio-raidus",
+      "source": "manual-reviewed"
+    },
+    "cavaleiro inseto": {
+      "match": "Cavaleiro Inseto",
+      "target": "Cavaleiro Insecto",
+      "passcode": 35052053,
+      "official_name_en": "Insect Knight",
+      "source": "manual-reviewed"
+    },
+    "controle hipnotizante": {
+      "match": "Controle Hipnotizante",
+      "target": "Mesmeric Control",
+      "passcode": 48642904,
+      "official_name_en": "Mesmeric Control",
+      "source": "manual-reviewed"
+    },
+    "dragao bebe filhote": {
+      "match": "Dragão Bebê(Filhote)",
+      "target": "Dragão Filhote",
+      "passcode": 88819587,
+      "official_name_en": "Baby Dragon",
+      "source": "manual-reviewed"
+    },
+    "dragao do brilho n 2": {
+      "match": "Dragão do Brilho N° 2",
+      "target": "Dragão do Brilho nº 2",
+      "passcode": 17658803,
+      "official_name_en": "Luster Dragon #2",
+      "source": "manual-reviewed"
+    },
+    "esplosao do bing bang": {
+      "match": "Esplosão do Bing Bang",
+      "target": "Explosão do Big Bang",
+      "passcode": 61127349,
+      "official_name_en": "Big Bang Shot",
+      "source": "manual-reviewed"
+    },
+    "espirito de aqua": {
+      "match": "Espírito de Aqua",
+      "target": "Espírito da Aqua",
+      "passcode": 40916023,
+      "official_name_en": "Aqua Spirit",
+      "source": "manual-reviewed"
+    },
+    "explosao maligna": {
+      "match": "Explosão Maligna",
+      "target": "Evil Blast",
+      "passcode": 15684835,
+      "official_name_en": "Evil Blast",
+      "source": "manual-reviewed"
+    },
+    "expressoroid": {
+      "match": "Expressoroid",
+      "target": "Expressoroide",
+      "passcode": 984114,
+      "official_name_en": "Expressroid",
+      "source": "manual-reviewed"
+    },
+    "ficha de ovelha": {
+      "match": "Ficha de Ovelha",
+      "target": "Black Sheep Token",
+      "passcode": 67284108,
+      "official_name_en": "Black Sheep Token",
+      "source": "manual-reviewed"
+    },
+    "gear golem a fortaleza movel": {
+      "match": "Gear Golem, A Fortaleza Móvel",
+      "target": "Gear Golen a Fortaleza Móvel",
+      "passcode": 30190809,
+      "official_name_en": "Gear Golem the Moving Fortress",
+      "source": "manual-reviewed"
+    },
+    "giroid": {
+      "match": "Giroid",
+      "target": "Giroide",
+      "passcode": 18325492,
+      "official_name_en": "Gyroid",
+      "source": "manual-reviewed"
+    },
+    "homem argila o heroi do elemento clayman": {
+      "match": "Homem Argila, o HERÓI do Elemento(Clayman)",
+      "target": "Clayman, o HERÓI do Elemento",
+      "passcode": 84327329,
+      "official_name_en": "Elemental HERO Clayman",
+      "source": "manual-reviewed"
+    },
+    "homem faisca sparkman o heroi do elemento": {
+      "match": "Homem Faísca (Sparkman), o HERÓI do Elemento",
+      "target": "Sparkman, o HERÓI do Elemento",
+      "passcode": 20721928,
+      "official_name_en": "Elemental HERO Sparkman",
+      "source": "manual-reviewed"
+    },
+    "homem faisca sparkman o heroi do elemento2": {
+      "match": "Homem Faísca (Sparkman), o HERÓI do Elemento2",
+      "target": "Sparkman, o HERÓI do Elemento",
+      "passcode": 20721928,
+      "official_name_en": "Elemental HERO Sparkman",
+      "source": "manual-reviewed"
+    },
+    "homem lama o heroi do elemento": {
+      "match": "Homem Lama, o Herói do Elemento",
+      "target": "Elemental HERO Mudballman",
+      "passcode": 52031567,
+      "official_name_en": "Elemental HERO Mudballman",
+      "source": "manual-reviewed"
+    },
+    "helios trimegisto": {
+      "match": "Hélios Trimegisto",
+      "target": "Hélios Trismegisto",
+      "passcode": 17286057,
+      "official_name_en": "Helios Trice Megistus",
+      "source": "manual-reviewed"
+    },
+    "jiboia peconha": {
+      "match": "Jiboia Peçonha",
+      "target": "Venom Boa",
+      "passcode": 9284723,
+      "official_name_en": "Venom Boa",
+      "source": "manual-reviewed"
+    },
+    "materia vylon": {
+      "match": "Matéria Vylon",
+      "target": "Vylon Material",
+      "passcode": 74657662,
+      "official_name_en": "Vylon Material",
+      "source": "manual-reviewed"
+    },
+    "miscelaneossauro": {
+      "match": "Miscelaneossauro",
+      "target": "Miscelaneussauro",
+      "passcode": 38572779,
+      "official_name_en": "Miscellaneousaurus",
+      "source": "manual-reviewed"
+    },
+    "murro da destruicao": {
+      "match": "Murro da Destruição",
+      "target": "Destruction Punch",
+      "passcode": 5616412,
+      "official_name_en": "Destruction Punch",
+      "source": "manual-reviewed"
+    },
+    "mumia vagueante": {
+      "match": "Múmia Vagueante",
+      "target": "Wandering Mummy",
+      "passcode": 42994702,
+      "official_name_en": "Wandering Mummy",
+      "source": "manual-reviewed"
+    },
+    "mumia venenosa": {
+      "match": "Múmia Venenosa",
+      "target": "Poison Mummy",
+      "passcode": 43716289,
+      "official_name_en": "Poison Mummy",
+      "source": "manual-reviewed"
+    },
+    "neos aqua o heroi do elemento": {
+      "match": "Neos Aqua, o HERÓI do Elemento",
+      "target": "Elemental HERO Aqua Neos",
+      "passcode": 55171412,
+      "official_name_en": "Elemental HERO Aqua Neos",
+      "source": "manual-reviewed"
+    },
+    "neos brilhante o heroi do elemento": {
+      "match": "Neos Brilhante, o HERÓI do Elemento",
+      "target": "Elemental HERO Glow Neos",
+      "passcode": 85507811,
+      "official_name_en": "Elemental HERO Glow Neos",
+      "source": "manual-reviewed"
+    },
+    "neos das trevas o heroi do elemento": {
+      "match": "Neos das Trevas, o HERÓI do Elemento",
+      "target": "Elemental HERO Dark Neos",
+      "passcode": 28677304,
+      "official_name_en": "Elemental HERO Dark Neos",
+      "source": "manual-reviewed"
+    },
+    "neos divino heroi do elemento": {
+      "match": "Neos Divino, HERÓI do Elemento",
+      "target": "Elemental HERO Divine Neos",
+      "passcode": 31111109,
+      "official_name_en": "Elemental HERO Divine Neos",
+      "source": "manual-reviewed"
+    },
+    "neos do ar o heroi do elemento": {
+      "match": "Neos do Ar, o HERÓI do Elemento",
+      "target": "Elemental HERO Air Neos",
+      "passcode": 11502550,
+      "official_name_en": "Elemental HERO Air Neos",
+      "source": "manual-reviewed"
+    },
+    "neos grandioso o heroi do elemento": {
+      "match": "Neos Grandioso, o HERÓI do Elemento",
+      "target": "Elemental HERO Grand Neos",
+      "passcode": 48996569,
+      "official_name_en": "Elemental HERO Grand Neos",
+      "source": "manual-reviewed"
+    },
+    "o cavaleiro sem cabeca": {
+      "match": "O Cavaleiro Sem Cabeça",
+      "target": "Cavaleiro Sem Cabeça",
+      "passcode": 5434080,
+      "official_name_en": "Headless Knight",
+      "source": "manual-reviewed"
+    },
+    "o dragao alado de ra fenix": {
+      "match": "O Dragão Alado de Rá - Fênix",
+      "target": "The Winged Dragon of Ra - Immortal Phoenix",
+      "passcode": 10000090,
+      "official_name_en": "The Winged Dragon of Ra - Immortal Phoenix",
+      "source": "manual-reviewed"
+    },
+    "placa gaia gigante da terra": {
+      "match": "Placa Gaia, Gigante da Terra",
+      "target": "Gaia Plate the Earth Giant",
+      "passcode": 14258627,
+      "official_name_en": "Gaia Plate the Earth Giant",
+      "source": "manual-reviewed"
+    },
+    "princesa de fogo": {
+      "match": "Princesa de Fogo",
+      "target": "Fire Princess",
+      "passcode": 64752646,
+      "official_name_en": "Fire Princess",
+      "source": "manual-reviewed"
+    },
+    "princesa abobora a princessa dos fantasmas": {
+      "match": "Princesa-Abóbora, a Princessa dos Fantasmas",
+      "target": "Princesa-Abóbora, a Princesa dos Fantasmas",
+      "passcode": 17601919,
+      "official_name_en": "Pumprincess the Princess of Ghosts",
+      "source": "manual-reviewed"
+    },
+    "prodigio do redemoinho de vento": {
+      "match": "Prodígio do Redemoinho de Vento",
+      "target": "Prodígio do Remoinho de Vento",
+      "passcode": 15090429,
+      "official_name_en": "Whirlwind Prodigy",
+      "source": "manual-reviewed"
+    },
+    "rei caveira caveira invocada 1": {
+      "match": "Rei Caveira (Caveira Invocada)(1)",
+      "target": "Caveira Invocada",
+      "passcode": 70781052,
+      "official_name_en": "Summoned Skull",
+      "source": "manual-reviewed"
+    },
+    "rei caveira caveira invocada": {
+      "match": "Rei Caveira (Caveira Invocada)",
+      "target": "Caveira Invocada",
+      "passcode": 70781052,
+      "official_name_en": "Summoned Skull",
+      "source": "manual-reviewed"
+    },
+    "rei caveira": {
+      "match": "Rei Caveira",
+      "target": "Caveira Invocada",
+      "passcode": 70781052,
+      "official_name_en": "Summoned Skull",
+      "source": "manual-reviewed"
+    },
+    "sauros do elemento": {
+      "match": "Sauros do elemento",
+      "target": "Saurus do Elemento",
+      "passcode": 92755808,
+      "official_name_en": "Element Saurus",
+      "source": "manual-reviewed"
+    },
+    "soldado canhao mk 2": {
+      "match": "Soldado Canhão MK-2",
+      "target": "Cannon Soldier MK-2",
+      "passcode": 14702066,
+      "official_name_en": "Cannon Soldier MK-2",
+      "source": "manual-reviewed"
+    },
+    "super veicroide uniao furtivo": {
+      "match": "Super Veicroide - União Furtivo",
+      "target": "Super Veicroide - União Furtiva",
+      "passcode": 3897065,
+      "official_name_en": "Super Vehicroid - Stealth Union",
+      "source": "manual-reviewed"
+    },
+    "tanque do mecanismo antigo": {
+      "match": "Tanque do Mecanismo Antigo",
+      "target": "Tanqueiro do Mecanismo Antigo",
+      "passcode": 91098230,
+      "official_name_en": "Ancient Gear Tanker",
+      "source": "manual-reviewed"
+    },
+    "ultimo resort": {
+      "match": "Último Resort",
+      "target": "APARATO ESPIRÃO - Último Resort",
+      "passcode": 37433748,
+      "official_name_en": "SPYRAL GEAR - Last Resort",
+      "source": "manual-reviewed"
+    },
+    "belz sapo": {
+      "match": "Belz Sapo",
+      "target": "Beelze Frog",
+      "passcode": 49522489,
+      "official_name_en": "Beelze Frog",
+      "source": "manual-reviewed"
+    },
+    "besta fantasma chifre selvagem": {
+      "match": "Besta Fantasma Chifre-Selvagem",
+      "target": "Phantom Beast Wild-Horn",
+      "passcode": 7576264,
+      "official_name_en": "Phantom Beast Wild-Horn",
+      "source": "manual-reviewed"
+    },
+    "besta fantasma lagarto de rocha": {
+      "match": "Besta Fantasma Lagarto-de-Rocha",
+      "target": "Phantom Beast Rock-Lizard",
+      "passcode": 70969517,
+      "official_name_en": "Phantom Beast Rock-Lizard",
+      "source": "manual-reviewed"
+    },
+    "carregador de homem bateria": {
+      "match": "Carregador de Homem-Bateria",
+      "target": "Batteryman Charger",
+      "passcode": 83446909,
+      "official_name_en": "Batteryman Charger",
+      "source": "manual-reviewed"
+    },
+    "cavaleiro mago negro": {
+      "match": "Cavaleiro Mago Negro",
+      "target": "Dark Magician Knight",
+      "passcode": 50725996,
+      "official_name_en": "Dark Magician Knight",
+      "source": "manual-reviewed"
+    },
+    "denise o agente do armagedom": {
+      "match": "Denise, o agente do Armagedom",
+      "target": "Demise, o Agente do Armagedom",
+      "passcode": 86124104,
+      "official_name_en": "Demise, Agent of Armageddon",
+      "source": "manual-reviewed"
+    },
+    "dragao arco iris pernicioso": {
+      "match": "Dragão Arco-Íris Pernicioso",
+      "target": "Malefic Rainbow Dragon",
+      "passcode": 598988,
+      "official_name_en": "Malefic Rainbow Dragon",
+      "source": "manual-reviewed"
+    },
+    "dragao do laser ciber": {
+      "match": "Dragão do Laser Ciber",
+      "target": "Cyber Laser Dragon",
+      "passcode": 4162088,
+      "official_name_en": "Cyber Laser Dragon",
+      "source": "manual-reviewed"
+    },
+    "dragao meteorico negro": {
+      "match": "Dragão Meteórico Negro",
+      "target": "Dragão Negro Meteoro",
+      "passcode": 90660762,
+      "official_name_en": "Meteor Black Dragon",
+      "source": "manual-reviewed"
+    },
+    "dragao meteorico": {
+      "match": "Dragão Meteórico",
+      "target": "Dragão Meteoro",
+      "passcode": 64271667,
+      "official_name_en": "Meteor Dragon",
+      "source": "manual-reviewed"
+    },
+    "espirito da brisa": {
+      "match": "Espírito da Brisa",
+      "target": "Spirit of the Breeze",
+      "passcode": 53530069,
+      "official_name_en": "Spirit of the Breeze",
+      "source": "manual-reviewed"
+    },
+    "ficha de limo": {
+      "match": "Ficha de Limo",
+      "target": "Slime Token",
+      "passcode": 21770261,
+      "official_name_en": "Slime Token",
+      "source": "manual-reviewed"
+    },
+    "freed o viajante corajoso": {
+      "match": "Freed, o Viajante Corajoso",
+      "target": "Freed, o Caminhante Corajoso",
+      "passcode": 16556849,
+      "official_name_en": "Freed the Brave Wanderer",
+      "source": "manual-reviewed"
+    },
+    "gaia o cavaleiro impetuoso 2": {
+      "match": "Gaia, o Cavaleiro Impetuoso 2",
+      "target": "Gaia, o Cavaleiro Impetuoso",
+      "passcode": 6368038,
+      "official_name_en": "Gaia The Fierce Knight",
+      "source": "manual-reviewed"
+    },
+    "gragonith o dragao luminoso": {
+      "match": "Gragonith, o Dragão Luminoso",
+      "target": "Gragonite, o Dragão Luminoso",
+      "passcode": 21785144,
+      "official_name_en": "Gragonith, Lightsworn Dragon",
+      "source": "manual-reviewed"
+    },
+    "knospe o heroi do elemento": {
+      "match": "Knospe, o HERÓI do Elemento",
+      "target": "Elemental HERO Knospe",
+      "passcode": 62107981,
+      "official_name_en": "Elemental HERO Knospe",
+      "source": "manual-reviewed"
+    },
+    "kuriboh alado lv9": {
+      "match": "Kuriboh Alado LV9",
+      "target": "Winged Kuriboh LV9",
+      "passcode": 33776734,
+      "official_name_en": "Winged Kuriboh LV9",
+      "source": "manual-reviewed"
+    },
+    "lamina sombria capitao do mundo das trevas": {
+      "match": "Lâmina Sombria, Capitão do Mundo das Trevas",
+      "target": "Dark Blade the Captain of the Evil World",
+      "passcode": 57784563,
+      "official_name_en": "Dark Blade the Captain of the Evil World",
+      "source": "manual-reviewed"
+    },
+    "musgo cintilante neoespacial": {
+      "match": "Musgo Cintilante Neoespacial",
+      "target": "Musgo Brilhante Neoespacial",
+      "passcode": 17732278,
+      "official_name_en": "Neo-Spacian Glow Moss",
+      "source": "manual-reviewed"
+    },
+    "navio fantasma": {
+      "match": "Navio Fantasma",
+      "target": "Ghost Ship",
+      "passcode": 33347467,
+      "official_name_en": "Ghost Ship",
+      "source": "manual-reviewed"
+    },
+    "neos tempestade o heroi do elemento": {
+      "match": "Neos Tempestade, o HERÓI do Elemento",
+      "target": "Elemental HERO Storm Neos",
+      "passcode": 49352945,
+      "official_name_en": "Elemental HERO Storm Neos",
+      "source": "manual-reviewed"
+    },
+    "ovelha mistica n 1": {
+      "match": "Ovelha Mística n° 1",
+      "target": "Mystical Sheep #1",
+      "passcode": 30451366,
+      "official_name_en": "Mystical Sheep #1",
+      "source": "manual-reviewed"
+    },
+    "rei caveira caveira invocada 2": {
+      "match": "Rei Caveira (Caveira Invocada)2",
+      "target": "Caveira Invocada",
+      "passcode": 70781052,
+      "official_name_en": "Summoned Skull",
+      "source": "manual-reviewed"
+    },
+    "tempestade de penas de harpia": {
+      "match": "Tempestade de Penas de Harpia",
+      "target": "Tempestade de Penas da Harpia",
+      "passcode": 87639778,
+      "official_name_en": "Harpie's Feather Storm",
+      "source": "manual-reviewed"
+    },
+    "tridao lendario altante": {
+      "match": "Tridão Lendário Altante",
+      "target": "Tridão Lendário Atlante",
+      "passcode": 28754338,
+      "official_name_en": "Legendary Atlantean Tridon",
+      "source": "manual-reviewed"
+    },
+    "bruxa do frio": {
+      "match": "Bruxa do Frio",
+      "target": "Cold Enchanter",
+      "passcode": 24661486,
+      "official_name_en": "Cold Enchanter",
+      "source": "manual-verified"
+    },
+    "escaratron": {
+      "match": "Escaratron",
+      "target": "Besourotron",
+      "passcode": 30587695,
+      "official_name_en": "Beetron",
+      "source": "manual-verified"
+    },
+    "adivinhacao sinistra": {
+      "match": "Adivinhação Sinistra",
+      "target": "Ominous Fortunetelling",
+      "passcode": 56995655,
+      "official_name_en": "Ominous Fortunetelling",
+      "source": "manual-verified"
+    },
+    "aprendiza amazoness": {
+      "match": "Aprendiza Amazoness",
+      "target": "Estagiária Amazoness",
+      "passcode": 89567993,
+      "official_name_en": "Amazoness Trainee",
+      "source": "manual-verified"
+    },
+    "bolsa de muco": {
+      "match": "Bolsa de Muco",
+      "target": "Mucus Yolk",
+      "passcode": 70307656,
+      "official_name_en": "Mucus Yolk",
+      "source": "manual-verified"
+    },
+    "dragao armado de espada": {
+      "match": "Dragão armado de espada",
+      "target": "Dragão de Cauda Assassina",
+      "passcode": 13069066,
+      "official_name_en": "Sword Arm of Dragon",
+      "source": "manual-verified"
+    },
+    "dragao supremo de olhos azuis": {
+      "match": "Dragão Supremo de olhos azuis",
+      "target": "Dragão Definitivo de Olhos Azuis",
+      "passcode": 23995346,
+      "official_name_en": "Blue-Eyes Ultimate Dragon",
+      "source": "manual-verified"
+    },
+    "fio selvagem o heroi do elemento": {
+      "match": "Fio Selvagem, o HERÓI do Elemento",
+      "target": "Elemental HERO Wildedge",
+      "passcode": 10526791,
+      "official_name_en": "Elemental HERO Wildedge",
+      "source": "manual-verified"
+    },
+    "heroi maligno atirador infernal": {
+      "match": "HERÓI Maligno Atirador Infernal",
+      "target": "HERÓI Maligno Franco-Atiradora Infernal",
+      "passcode": 50282757,
+      "official_name_en": "Evil HERO Infernal Sniper",
+      "source": "manual-verified"
+    },
+    "miragem do destino": {
+      "match": "Miragem do Destino",
+      "target": "Destiny Mirage",
+      "passcode": 15294090,
+      "official_name_en": "Destiny Mirage",
+      "source": "manual-verified"
+    },
+    "naja peconhenta": {
+      "match": "Naja Peçonhenta",
+      "target": "Venom Cobra",
+      "passcode": 22499463,
+      "official_name_en": "Venom Cobra",
+      "source": "manual-verified"
+    },
+    "neos da labareda o heroi do elemento": {
+      "match": "Neos da Labareda, o HERÓI do Elemento",
+      "target": "Elemental HERO Flare Neos",
+      "passcode": 81566151,
+      "official_name_en": "Elemental HERO Flare Neos",
+      "source": "manual-verified"
+    },
+    "o iluminado o heroi do elemento": {
+      "match": "O Iluminado, O HERÓI do Elemento,",
+      "target": "Elemental HERO The Shining",
+      "passcode": 22061412,
+      "official_name_en": "Elemental HERO The Shining",
+      "source": "manual-verified"
+    },
+    "sorrateiroide": {
+      "match": "Sorrateiroide",
+      "target": "Furtivoroide",
+      "passcode": 98049038,
+      "official_name_en": "Stealthroid",
+      "source": "manual-verified"
+    },
+    "taca de ases": {
+      "match": "Taça de Ases",
+      "target": "Cup of Ace",
+      "passcode": 37812118,
+      "official_name_en": "Cup of Ace",
+      "source": "manual-verified"
+    },
+    "dama botanica": {
+      "match": "Dama Botânica",
+      "target": "Botanical Girl",
+      "passcode": 84824601,
+      "official_name_en": "Botanical Girl",
+      "source": "manual-verified"
+    },
+    "heroi do destino defunto": {
+      "match": "HERÓI do Destino - Defunto",
+      "target": "Destiny HERO - Departed",
+      "passcode": 39829561,
+      "official_name_en": "Destiny HERO - Departed",
+      "source": "manual-verified"
+    },
+    "clava chave": {
+      "match": "Clava Chave",
+      "target": "Key Mace",
+      "passcode": 1929294,
+      "official_name_en": "Key Mace",
+      "source": "manual-verified"
+    },
+    "sra calida o heroi do elemento": {
+      "match": "Sra. Cálida, o HERÓI do Elemento",
+      "target": "Elemental HERO Lady Heat",
+      "passcode": 95362816,
+      "official_name_en": "Elemental HERO Lady Heat",
+      "source": "manual-verified"
+    },
+    "bolhas ilusorias": {
+      "match": "Bolhas Ilusórias",
+      "target": "Bubble Illusion",
+      "passcode": 80075749,
+      "official_name_en": "Bubble Illusion",
+      "source": "manual-verified"
+    },
+    "contragolpe da gema": {
+      "match": "Contragolpe da Gema",
+      "target": "Contra Gema",
+      "passcode": 11136371,
+      "official_name_en": "Counter Gem",
+      "source": "manual-verified"
+    },
+    "demonio selvagem": {
+      "match": "Demônio Selvagem",
+      "target": "Diabrete Selvagem",
+      "passcode": 41392891,
+      "official_name_en": "Feral Imp",
+      "source": "manual-verified"
+    },
+    "sibilar de serpente": {
+      "match": "Sibilar de Serpente",
+      "target": "Snake Whistle",
+      "passcode": 81791932,
+      "official_name_en": "Snake Whistle",
+      "source": "manual-verified"
+    },
+    "retorno explosivo": {
+      "match": "Retorno Explosivo",
+      "target": "Burst Return",
+      "passcode": 27191436,
+      "official_name_en": "Burst Return",
+      "source": "manual-verified"
+    },
+    "fonte do renascimento": {
+      "match": "Fonte do Renascimento",
+      "target": "Spring of Rebirth",
+      "passcode": 94425169,
+      "official_name_en": "Spring of Rebirth",
+      "source": "manual-verified"
+    },
+    "vibora da peconha": {
+      "match": "Víbora da Peçonha",
+      "target": "Venom Snake",
+      "passcode": 73899015,
+      "official_name_en": "Venom Snake",
+      "source": "manual-verified"
+    },
+    "rei caveira toon": {
+      "match": "Rei Caveira Toon",
+      "target": "Caveira Invocada Toon",
+      "passcode": 91842653,
+      "official_name_en": "Toon Summoned Skull",
+      "source": "manual-verified"
+    },
+    "espaco de luz reveladora": {
+      "match": "Espaço de Luz Reveladora",
+      "target": "Array of Revealing Light",
+      "passcode": 69296555,
+      "official_name_en": "Array of Revealing Light",
+      "source": "manual-verified"
+    },
+    "robodama": {
+      "match": "Robodama",
+      "target": "Robolady",
+      "passcode": 92421852,
+      "official_name_en": "Robolady",
+      "source": "manual-verified"
+    },
+    "super robodama": {
+      "match": "Super Robodama",
+      "target": "Super Robolady",
+      "passcode": 75923050,
+      "official_name_en": "Super Robolady",
+      "source": "manual-verified"
+    },
+    "porta avioesroid": {
+      "match": "Porta-aviõesroid",
+      "target": "Carrierroid",
+      "passcode": 46848859,
+      "official_name_en": "Carrierroid",
+      "source": "manual-verified"
+    },
+    "formigantitamundua": {
+      "match": "Formigantitamunduá",
+      "target": "Anteatereatingant",
+      "passcode": 13250922,
+      "official_name_en": "Anteatereatingant",
+      "source": "manual-verified"
+    },
+    "controle de ataque": {
+      "match": "Controle de Ataque",
+      "target": "Controle de Atráfico",
+      "passcode": 46083380,
+      "official_name_en": "Attraffic Control",
+      "source": "manual-verified"
+    },
+    "dormindo em servico": {
+      "match": "Dormindo em Serviço",
+      "target": "Asleep at the Switch",
+      "passcode": 99657399,
+      "official_name_en": "Asleep at the Switch",
+      "source": "manual-verified"
+    },
+    "maquina de colocar energia espiritual": {
+      "match": "Máquina de Colocar Energia Espiritual",
+      "target": "Spiritual Energy Settle Machine",
+      "passcode": 99173029,
+      "official_name_en": "Spiritual Energy Settle Machine",
+      "source": "manual-verified"
+    },
+    "artilheiro da defesa o heroi do elemento": {
+      "match": "Artilheiro da Defesa, o HERÓI do Elemento",
+      "target": "Disparador Destrutivo, o HERÓI do Elemento",
+      "passcode": 47737087,
+      "official_name_en": "Elemental HERO Rampart Blaster",
+      "source": "manual-verified"
+    }
+  }
+}

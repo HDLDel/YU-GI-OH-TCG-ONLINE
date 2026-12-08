@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "purpose": "Arquivos de dados usados pelo jogo para resolver fusões/rituais.",
+  "files": {
+    "classic_recipes": {
+      "path": "game/data/fusions/classic_recipes.json",
+      "use": "Receitas curadas DM/GX com nomes originais (PT/EN) e imagens locais quando disponíveis.",
+      "counts": {
+        "fusions": 33,
+        "rituals": 15
+      }
+    },
+    "fusion_aliases": {
+      "path": "game/data/fusions/fusion_aliases.json",
+      "use": "Nomes das receitas -> passcode oficial. Inclui notas para materiais variáveis/ambíguos.",
+      "counts": {
+        "names": 99,
+        "unresolved": 5
+      }
+    },
+    "classic_recipes_resolved": {
+      "path": "game/data/fusions/classic_recipes_resolved.json",
+      "use": "Mesmas receitas com passcodes e status (valid/partial/invalid). Preferir no jogo.",
+      "counts": {
+        "valid": 42,
+        "partial": 2,
+        "invalid": 4
+      }
+    },
+    "recipes_report": {
+      "path": "game/data/fusions/RECIPES_REPORT.md",
+      "use": "Relatório legível das receitas válidas/parciais/inválidas."
+    },
+    "reference_scripts": {
+      "path": "game/data/fusions/reference_scripts/",
+      "use": "Scripts Fusion.AddProcMix de referência para fusões sem efeito. Não sobrescrever CardScripts oficiais.",
+      "counts": {
+        "scripts": 9
+      }
+    },
+    "forbidden_memories_pair_index": {
+      "path": "game/data/fusions/forbidden_memories_pair_index.json",
+      "use": "Lookup O(1) de fusão por par (Forbidden Memories). Chave: 'idA+idB' (ordenado).",
+      "counts": {
+        "cards": 722,
+        "fusion_pairs_unique": 25131
+      }
+    }
+  },
+  "notes": [
+    "Para o simulador de cartas clássicas (Cartas Caseiras), use classic_recipes_resolved.json.",
+    "Se precisar dos nomes originais/imagens das receitas, use classic_recipes.json.",
+    "Para modo/compatibilidade Forbidden Memories, use forbidden_memories_pair_index.json.",
+    "Os CSV/JSON completos de referência permanecem em docs/lists/."
+  ]
+}

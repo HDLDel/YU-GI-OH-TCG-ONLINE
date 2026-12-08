@@ -1,0 +1,852 @@
+{
+  "version": 1,
+  "scope": "classic_dm_gx",
+  "description": "Receitas curadas de fusão/ritual para cartas clássicas (DM/GX). Usar como base do sistema de fusão/ritual do jogo.",
+  "image_base_dir_hint": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas",
+  "fusions": [
+    {
+      "id": "fusion-001",
+      "type": "fusion",
+      "result": "Dragão Definitivo de Olhos Azuis",
+      "materials": [
+        "Dragão Branco de Olhos Azuis",
+        "Dragão Branco de Olhos Azuis",
+        "Dragão Branco de Olhos Azuis"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Blue-Eyes Ultimate Dragon",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Toon de Olhos Azuis.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Branco de Olhos Azuis5.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Branco de Olhos Azuis5.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Branco de Olhos Azuis5.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-002",
+      "type": "fusion",
+      "result": "Caveira Flamejante",
+      "materials": [
+        "Crânio Invocado",
+        "Senhor das Chamas"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Flame Swordsman",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Ante.png",
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Uria, o Senhor das Chamas Cortantes.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-003",
+      "type": "fusion",
+      "result": "Dragão Caveira Negro",
+      "materials": [
+        "Caveira Invocada",
+        "Dragão Negro de Olhos Vermelhos"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Black Skull Dragon",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Rei Caveira (Caveira Invocada).png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Negro de Olhos Vermelhos.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-004",
+      "type": "fusion",
+      "result": "Gaia, o Cavaleiro Dragão",
+      "materials": [
+        "Gaia, o Cavaleiro Impetuoso",
+        "Dragão Maldito (Curse of Dragon)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Gaia the Dragon Champion",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Gaia, o Cavaleiro Impetuoso Célere.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Gaia, o Cavaleiro Impetuoso Célere.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-005",
+      "type": "fusion",
+      "result": "Dragão de Mil Olhos",
+      "materials": [
+        "Renunciado",
+        "Ídolo dos Mil Olhos"
+      ],
+      "spell": "Fusão especial (efeito do Renunciado)",
+      "era": "DM",
+      "notes": "Thousand-Eyes Restrict",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Renunciado.png",
+        ""
+      ],
+      "spell_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Renunciado.png"
+    },
+    {
+      "id": "fusion-006",
+      "type": "fusion",
+      "result": "Dragão Milenar",
+      "materials": [
+        "Mago do Tempo",
+        "Bebê Dragão"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Thousand Dragon",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Mago do Tempo.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-007",
+      "type": "fusion",
+      "result": "Mestre de Oz",
+      "materials": [
+        "Des Koala",
+        "Grande Koala"
+      ],
+      "spell": "Polimerização",
+      "era": "DM/GX",
+      "notes": "Master of Oz",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Mestre de Oz.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Des Koala.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-008",
+      "type": "fusion",
+      "result": "Karbonala Guerreiro",
+      "materials": [
+        "M-Warrior #1",
+        "M-Warrior #2"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Karbonala Warrior",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-009",
+      "type": "fusion",
+      "result": "Paladino Negro",
+      "materials": [
+        "Mago Negro",
+        "Buster Blader (Cavaleiro do Dragão)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Dark Paladin",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Paladino Negro.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Mago Negro.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-010",
+      "type": "fusion",
+      "result": "Guerreiro Foguete",
+      "materials": [
+        "Lady Dragão Guerreira D.",
+        "O Furioso Mortar Dragon"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Rocket Warrior (anime)",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Guerreiro Foguete.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/D.D. Lady Guerreira.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-011",
+      "type": "fusion",
+      "result": "Dragão de Fogo Negro",
+      "materials": [
+        "Dragão Negro de Olhos Vermelhos",
+        "Senhor das Chamas"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Darkfire Dragon",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Dragão Negro de Olhos Vermelhos.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Uria, o Senhor das Chamas Cortantes.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-012",
+      "type": "fusion",
+      "result": "Dragão Metálico Raro",
+      "materials": [
+        "Dragão Bizarro Menor",
+        "Dragão Metálico"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Rare Metal Dragon",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-013",
+      "type": "fusion",
+      "result": "Dragão Caveira Demoníaco",
+      "materials": [
+        "Cave Summoned Skull / Caveira Invocada",
+        "Demônio / Caveira"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Fiend Skull Dragon (ref.)",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Rei Caveira (Caveira Invocada)(1).png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-014",
+      "type": "fusion",
+      "result": "Música, o Rei Místico",
+      "materials": [
+        "Lady da Feitiçaria",
+        "Witch of the Black Forest (ref.)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Music the King (anime)",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-015",
+      "type": "fusion",
+      "result": "Homem-Alado das Chamas (Flame Wingman)",
+      "materials": [
+        "Avian",
+        "Burstinatrix"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Flame Wingman",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem-Alado das Chamas, o HERÓI do Elemento.png",
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Burstinatrix, o HERÓI do Elemento.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-016",
+      "type": "fusion",
+      "result": "Gigante do Trovão (Thunder Giant)",
+      "materials": [
+        "Sparkman",
+        "Clayman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Thunder Giant",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Ante.png",
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Faísca (Sparkman), o HERÓI do Elemento.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Argila, o HERÓI do Elemento(Clayman).png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-017",
+      "type": "fusion",
+      "result": "Rampart Blaster",
+      "materials": [
+        "Burstinatrix",
+        "Clayman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Rampart Blaster",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Burstinatrix, o HERÓI do Elemento.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Argila, o HERÓI do Elemento(Clayman).png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-018",
+      "type": "fusion",
+      "result": "Tempest",
+      "materials": [
+        "Avian",
+        "Sparkman",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Tempest",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Tempestade Pesada.png",
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Faísca (Sparkman), o HERÓI do Elemento.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-019",
+      "type": "fusion",
+      "result": "Steam Healer",
+      "materials": [
+        "Burstinatrix",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Steam Healer",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Burstinatrix, o HERÓI do Elemento.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-020",
+      "type": "fusion",
+      "result": "Wildedge",
+      "materials": [
+        "Wildheart",
+        "Bladedge"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Wildedge",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-021",
+      "type": "fusion",
+      "result": "Homem-Alado Selvagem (Wild Wingman)",
+      "materials": [
+        "Wildheart",
+        "Avian"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Wild Wingman",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem-Alado Selvagem , o HERÓI do Elemento.png",
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-022",
+      "type": "fusion",
+      "result": "Mariner",
+      "materials": [
+        "Bubbleman",
+        "Avian"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Mariner",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-023",
+      "type": "fusion",
+      "result": "Mudballman",
+      "materials": [
+        "Bubbleman",
+        "Clayman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Mudballman",
+      "result_image": null,
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Argila, o HERÓI do Elemento(Clayman).png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-024",
+      "type": "fusion",
+      "result": "Electrum",
+      "materials": [
+        "Avian",
+        "Burstinatrix",
+        "Clayman",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Electrum (4 materiais)",
+      "result_image": null,
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Burstinatrix, o HERÓI do Elemento.png",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Argila, o HERÓI do Elemento(Clayman).png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-025",
+      "type": "fusion",
+      "result": "Shining Flare Wingman",
+      "materials": [
+        "Flame Wingman",
+        "Sparkman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Shining Flare Wingman",
+      "result_image": null,
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Faísca (Sparkman), o HERÓI do Elemento.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-026",
+      "type": "fusion",
+      "result": "Shining Phoenix Enforcer",
+      "materials": [
+        "Phoenix Enforcer (fusão)",
+        "Sparkman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "referência GX",
+      "result_image": null,
+      "material_images": [
+        "",
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Faísca (Sparkman), o HERÓI do Elemento.png"
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-027",
+      "type": "fusion",
+      "result": "Phoenix Enforcer",
+      "materials": [
+        "Avian",
+        "Bladedge"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Elemental HERO Phoenix Enforcer",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-028",
+      "type": "fusion",
+      "result": "Darkbright",
+      "materials": [
+        "Sparkman",
+        "Necroshade"
+      ],
+      "spell": "Fusão (Dark Fusion/ref.)",
+      "era": "GX",
+      "notes": "Elemental HERO Darkbright",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Homem Faísca (Sparkman), o HERÓI do Elemento.png",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-029",
+      "type": "fusion",
+      "result": "Necroid Shaman",
+      "materials": [
+        "Wildheart",
+        "Necroshade"
+      ],
+      "spell": "Fusão (Dark Fusion/ref.)",
+      "era": "GX",
+      "notes": "Elemental HERO Necroid Shaman",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-030",
+      "type": "fusion",
+      "result": "Cyber Twin Dragon",
+      "materials": [
+        "Cyber Dragon",
+        "Cyber Dragon"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Cyber Twin Dragon",
+      "result_image": null,
+      "material_images": [
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-031",
+      "type": "fusion",
+      "result": "Cyber End Dragon",
+      "materials": [
+        "Cyber Dragon",
+        "Cyber Dragon",
+        "Cyber Dragon"
+      ],
+      "spell": "Polimerização",
+      "era": "GX",
+      "notes": "Cyber End Dragon",
+      "result_image": null,
+      "material_images": [
+        "",
+        "",
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-032",
+      "type": "fusion",
+      "result": "Chimeratech Overdragon",
+      "materials": [
+        "Cyber Dragon + máquinas (variável)"
+      ],
+      "spell": "Polimerização / Super/Overload",
+      "era": "GX",
+      "notes": "Chimeratech Overdragon",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "spell_image": null
+    },
+    {
+      "id": "fusion-033",
+      "type": "fusion",
+      "result": "Sanwitch",
+      "materials": [
+        "Sangan",
+        "Witch of the Black Forest"
+      ],
+      "spell": "Polimerização",
+      "era": "DM",
+      "notes": "Sanwitch",
+      "result_image": null,
+      "material_images": [
+        "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Sangan.png",
+        ""
+      ],
+      "spell_image": null
+    }
+  ],
+  "rituals": [
+    {
+      "id": "ritual-001",
+      "type": "ritual",
+      "result": "Renunciado",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual de Ilusão Negra",
+      "era": "DM",
+      "notes": "Relinquished",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Renunciado.png",
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Ritual de Ilusão Negra.png"
+    },
+    {
+      "id": "ritual-002",
+      "type": "ritual",
+      "result": "Soldado do Lustro Negro",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual do Soldado Lustro Negro",
+      "era": "DM",
+      "notes": "Black Luster Soldier",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-003",
+      "type": "ritual",
+      "result": "Mago do Caos Negro",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual da Magia Negra",
+      "era": "DM",
+      "notes": "Magician of Black Chaos",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Mago Comandante do Caos.png",
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Ritual de Ilusão Negra.png"
+    },
+    {
+      "id": "ritual-004",
+      "type": "ritual",
+      "result": "Zera, o Mante",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual de Zera",
+      "era": "DM",
+      "notes": "Zera the Mant",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Zera, o Mante.png",
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Ritual de Zera.png"
+    },
+    {
+      "id": "ritual-005",
+      "type": "ritual",
+      "result": "Sengenjin",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Portão do Milênio / Ritual Sengenjin",
+      "era": "DM",
+      "notes": "Sengenjin",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-006",
+      "type": "ritual",
+      "result": "Chakura",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ressurreição de Chakra",
+      "era": "DM",
+      "notes": "Chakra",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-007",
+      "type": "ritual",
+      "result": "Garma, a Serpente",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Turtle Oath / Pacto",
+      "era": "DM",
+      "notes": "Javelin Beetle Pact",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-008",
+      "type": "ritual",
+      "result": "Hambúrguer Faminto",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Receita de Hambúrguer",
+      "era": "DM",
+      "notes": "Hungry Burger",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-009",
+      "type": "ritual",
+      "result": "Fortaleza da Baleia",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Fortress Whale's Oath",
+      "era": "DM",
+      "notes": "Fortress Whale",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Baleia Fortaleza.png",
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-010",
+      "type": "ritual",
+      "result": "Performance da Espada",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Commencement Dance",
+      "era": "DM",
+      "notes": "Performance of Sword",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-011",
+      "type": "ritual",
+      "result": "Shinato, Rei de um Plano Superior",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Arca de Shinato",
+      "era": "DM/GX",
+      "notes": "Shinato, King of a Higher Plane",
+      "result_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Shinato, Rei de um Plano Superior.png",
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": "/home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/Arca de Shinato.png"
+    },
+    {
+      "id": "ritual-012",
+      "type": "ritual",
+      "result": "Reshef, o Destruidor",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual Final da Aniquilação",
+      "era": "GX",
+      "notes": "Reshef the Dark Being",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-013",
+      "type": "ritual",
+      "result": "Garlandolf, Rei da Destruição",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual da Destruição",
+      "era": "GX",
+      "notes": "Garlandolf, King of Destruction",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-014",
+      "type": "ritual",
+      "result": "Licantropo",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Contrato com o Abismo",
+      "era": "GX",
+      "notes": "Lycanthrope",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    },
+    {
+      "id": "ritual-015",
+      "type": "ritual",
+      "result": "Paladino de Magia Negra",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual do Cavaleiro",
+      "era": "GX",
+      "notes": "Paladin of Dark Dragon (ref.)",
+      "result_image": null,
+      "material_images": [
+        ""
+      ],
+      "ritual_spell_image": null
+    }
+  ]
+}

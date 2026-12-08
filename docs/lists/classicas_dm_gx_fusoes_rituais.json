@@ -1,0 +1,329 @@
+{
+  "scope": "Yu-Gi-Oh! clássico (DM/GX) - referência prática (não exaustiva)",
+  "notes": "Lista de fusões/rituais clássicos conhecidos. Imagens (quando encontradas) vêm da pasta local /home/del/Downloads/YU-GI-OH COMPLETO/cartascaseiras_yugioh_classicas_todas/.",
+  "rituals": [
+    {
+      "result": "Renunciado",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual de Ilusão Negra",
+      "era": "DM"
+    },
+    {
+      "result": "Zera, o Mante",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual de Zera",
+      "era": "DM"
+    },
+    {
+      "result": "Shinato, Rei de um Plano Superior",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Arca de Shinato",
+      "era": "DM/GX"
+    },
+    {
+      "result": "Soldado do Lustro Negro",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual do Soldado Lustro Negro",
+      "era": "DM"
+    },
+    {
+      "result": "Mago do Caos Negro",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual da Magia Negra",
+      "era": "DM"
+    },
+    {
+      "result": "Hambúrguer Faminto",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Receita de Hambúrguer",
+      "era": "DM"
+    },
+    {
+      "result": "Sengenjin",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ressurreição de Sengenjin (Millennium Stone)",
+      "era": "DM"
+    },
+    {
+      "result": "Garma, a Serpente",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Pacto do Besouro Javelin / Turtle Oath (varia)",
+      "era": "DM"
+    },
+    {
+      "result": "Performance da Espada",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual Commencement Dance",
+      "era": "DM"
+    },
+    {
+      "result": "Chakra",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ressurreição de Chakra",
+      "era": "DM"
+    },
+    {
+      "result": "Fortaleza da Baleia",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Juramento da Baleia Fortaleza",
+      "era": "DM"
+    },
+    {
+      "result": "Reshef, o Destruidor",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual Final da Aniquilação",
+      "era": "GX"
+    },
+    {
+      "result": "Garlandolf, Rei da Destruição",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Ritual da Destruição",
+      "era": "GX"
+    },
+    {
+      "result": "Licantropo (Lycanthrope)",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Contrato com o Abismo",
+      "era": "GX"
+    },
+    {
+      "result": "Des Gardius, a Besta Mascarada",
+      "materials": [
+        "(Tributos conforme ritual)"
+      ],
+      "ritual_spell": "Maldição da Besta Mascarada",
+      "era": "GX"
+    }
+  ],
+  "fusions": [
+    {
+      "result": "Dragão Definitivo de Olhos Azuis",
+      "materials": [
+        "Dragão Branco de Olhos Azuis",
+        "Dragão Branco de Olhos Azuis",
+        "Dragão Branco de Olhos Azuis"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Caveira Flamejante",
+      "materials": [
+        "Crânio Invocado",
+        "Senhor das Chamas"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Dragão Caveira Negro",
+      "materials": [
+        "Caveira Invocada",
+        "Dragão Negro de Olhos Vermelhos"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Gaia, o Cavaleiro Dragão",
+      "materials": [
+        "Gaia, o Cavaleiro Impetuoso",
+        "Dragão Maldito (Curse of Dragon)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Dragão de Mil Olhos",
+      "materials": [
+        "Relinquished (Renunciado)",
+        "Thousand-Eyes Idol / Ídolo dos Mil Olhos"
+      ],
+      "spell": "(fusão especial)",
+      "era": "DM"
+    },
+    {
+      "result": "Kaiser Dragão / Dragão Revolver",
+      "materials": [
+        "Senhor dos Dragões",
+        "Eldeen / outros"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Mestre de Oz",
+      "materials": [
+        "Des Koala",
+        "Grande Koala"
+      ],
+      "spell": "Polimerização",
+      "era": "DM/GX"
+    },
+    {
+      "result": "Karbonala Guerreiro",
+      "materials": [
+        "M-Warrior #1",
+        "M-Warrior #2"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Anfíbio Bugroth MK-3",
+      "materials": [
+        "Ground Attacker Bugroth",
+        "(anfíbio)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM"
+    },
+    {
+      "result": "Paladino Negro",
+      "materials": [
+        "Mago Negro",
+        "Buster Blader (Cavaleiro do Dragão)"
+      ],
+      "spell": "Polimerização",
+      "era": "DM/GX"
+    },
+    {
+      "result": "Homem-Alado das Chamas (Flame Wingman)",
+      "materials": [
+        "Avian",
+        "Burstinatrix"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Gigante do Trovão (Thunder Giant)",
+      "materials": [
+        "Sparkman",
+        "Clayman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Rampart Blaster",
+      "materials": [
+        "Clayman",
+        "Burstinatrix"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Tempest",
+      "materials": [
+        "Avian",
+        "Sparkman",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Steam Healer",
+      "materials": [
+        "Burstinatrix",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Wildedge",
+      "materials": [
+        "Wildheart",
+        "Bladedge"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Homem-Alado Selvagem (Wild Wingman)",
+      "materials": [
+        "Wildheart",
+        "Avian"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Mariner",
+      "materials": [
+        "Bubbleman",
+        "Avian"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Mudballman",
+      "materials": [
+        "Bubbleman",
+        "Clayman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Electrum",
+      "materials": [
+        "Clayman",
+        "Burstinatrix",
+        "Avian",
+        "Bubbleman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Shining Flare Wingman",
+      "materials": [
+        "Flame Wingman",
+        "Sparkman"
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    },
+    {
+      "result": "Phoenix Enforcer / etc",
+      "materials": [
+        "..."
+      ],
+      "spell": "Polimerização",
+      "era": "GX"
+    }
+  ]
+}

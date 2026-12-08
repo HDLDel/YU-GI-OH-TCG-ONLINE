@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "description": "Cartas caseiras que nao correspondem a uma carta oficial. anime_only = existe apenas no anime/manga e precisara de .cdb + Lua proprios; exclude = nao e uma carta jogavel (ex.: verso).",
+  "anime_only": {
+    "armadilha do alcapao": {
+      "name": "Armadilha do Alçapão",
+      "name_en": "Pitfall",
+      "note": "Armadilha do anime, sem equivalente OCG/TCG."
+    },
+    "garra maligna": {
+      "name": "Garra Maligna",
+      "name_en": "Dark Claw",
+      "note": "Magia de Equipamento do anime, sem equivalente OCG/TCG."
+    },
+    "lanca bolhas": {
+      "name": "Lança-Bolhas",
+      "name_en": "Bubble Shooter",
+      "note": "Magia do anime, sem equivalente OCG/TCG."
+    },
+    "martelo magico": {
+      "name": "Martelo Mágico",
+      "name_en": "Magic Hammer",
+      "note": "Magia do anime, sem equivalente OCG/TCG."
+    },
+    "parede de fogo": {
+      "name": "Parede de Fogo",
+      "name_en": "Wall of Fire",
+      "note": "Armadilha do anime, sem equivalente OCG/TCG."
+    }
+  },
+  "exclude": {
+    "parte de tras das cartas": {
+      "name": "Parte de Trás das cartas",
+      "note": "Verso de carta; nao entra no catalogo jogavel."
+    }
+  }
+}
