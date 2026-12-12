@@ -523,7 +523,7 @@ private:
 		wsy = (f32)screen.Height / (640.0f * DPI);
 
 		// mainMenuWidth = max(280, largura do titulo de versao + 15) — igual ao jogo.
-		const wchar_t* version = L"YU-Gi-OH BR CLASSICO-FB 0.9 beta | Project Ignis: EDOPro | 41.0.2 \"Bagooska\"";
+		const wchar_t* version = L"YU-Gi-OH BR CLASSICO-FB 0.9 beta";
 		const f32 titleBaseW = (f32)titleFont.width(version) / DPI;
 		menuBaseWidth = std::max(280, (s32)std::lround(titleBaseW) + 15);
 
@@ -721,7 +721,12 @@ private:
 		c.line(position2di(p.UpperLeftCorner.X + S(10.0f), p.UpperLeftCorner.Y + titleH + 1),
 			position2di(p.UpperLeftCorner.X + S(90.0f), p.UpperLeftCorner.Y + titleH + 1), withAlpha(COL_GOLD, 140));
 
-		const wchar_t* version = L"YU-Gi-OH BR CLASSICO-FB 0.9 beta | Project Ignis: EDOPro | 41.0.2 \"Bagooska\"";
+		const wchar_t* version = L"YU-Gi-OH BR CLASSICO-FB 0.9 beta";
+		static bool loggedTitle = false;
+		if(!loggedTitle) {
+			std::fprintf(stderr, "Titulo desenhado no menu: %ls\n", version);
+			loggedTitle = true;
+		}
 		titleFont.left(version, p.UpperLeftCorner.X + S(10.0f), p.UpperLeftCorner.Y,
 			titleH, p.getWidth() - S(20.0f), COL_GOLD, true);
 
