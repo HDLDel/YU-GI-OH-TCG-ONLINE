@@ -11,7 +11,8 @@
 //   - Barra de menu superior e botao de configuracoes no canto inferior esquerdo.
 //
 // So a PELE muda: cores, tipografia, cantos, sombras e estados de hover.
-// Nenhuma textura externa e necessaria; o fundo usa texturas/bg_menu.png.
+// A unica textura externa e o fundo (textures/bg_menu.png), localizado a partir
+// do executavel, entao funciona mesmo abrindo de dentro de build/mockup.
 // -----------------------------------------------------------------------------
 
 #include <irrlicht.h>
@@ -22,6 +23,13 @@
 #include <cstdio>
 #include <string>
 #include <vector>
+
+#ifdef _WIN32
+#include <windows.h>
+#else
+#include <limits.h>
+#include <unistd.h>
+#endif
 
 using namespace irr;
 using namespace core;
@@ -62,6 +70,61 @@ const SColor COL_PANEL_BORDER = rgb(40, 53, 82);
 const SColor COL_BTN_TOP      = rgb(24, 34, 58);
 const SColor COL_BTN_HOVER    = rgb(34, 50, 84);
 const SColor COL_BTN_BORDER   = rgb(46, 62, 96);
+
+// -----------------------------------------------------------------------------
+// Localizacao de assets
+//
+// A previa pode ser aberta de qualquer diretorio (por exemplo, de dentro de
+// build/mockup). Por isso os assets sao procurados a partir do executavel e
+// dos diretorios pais, e nao apenas do diretorio atual.
+// -----------------------------------------------------------------------------
+io::path executableDirectory() {
+#ifdef _WIN32
+	char buffer[MAX_PATH] = {};
+	if(GetModuleFileNameA(nullptr, buffer, MAX_PATH) > 0) {
+		io::path exe(buffer);
+		const auto slash = exe.findLast('/');
+		if(slash != -1)
+			return exe.subString(0, slash);
+	}
+#else
+	char buffer[PATH_MAX] = {};
+	const auto len = readlink("/proc/self/exe", buffer, sizeof(buffer) - 1);
+	if(len > 0) {
+		buffer[len] = '\0';
+		io::path exe(buffer);
+		const auto slash = exe.findLast('/');
+		if(slash > 0)
+			return exe.subString(0, slash);
+	}
+#endif
+	return io::path(".");
+}
+
+// Procura um caminho relativo no diretorio atual, no diretorio do executavel e
+// nos seus pais (cobre build/mockup -> build -> raiz do projeto).
+io::path findAsset(io::IFileSystem* fs, const io::path& relative) {
+	std::vector<io::path> roots;
+	roots.emplace_back(io::path("."));
+
+	io::path dir = executableDirectory();
+	for(int i = 0; i < 6 && !dir.empty(); ++i) {
+		roots.push_back(dir);
+		const auto slash = dir.findLast('/');
+		if(slash <= 0)
+			break;
+		dir = dir.subString(0, slash);
+	}
+
+	for(const auto& root : roots) {
+		io::path candidate = root;
+		candidate += "/";
+		candidate += relative;
+		if(fs->existFile(candidate))
+			return candidate;
+	}
+	return io::path();
+}
 
 // -----------------------------------------------------------------------------
 // Canvas: primitivas 2D preenchidas (o draw2DPolygon do Irrlicht so faz contorno).
@@ -387,22 +450,23 @@ private:
 	}
 
 	void loadFonts() {
-		const io::path candidates[] = {
-			io::path("fonts/NotoSansJP-Regular.otf"),
-			io::path("../fonts/NotoSansJP-Regular.otf"),
-			io::path("/usr/share/fonts/TTF/OpenSans-Regular.ttf"),
-			io::path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
-		};
-		io::path fontPath;
-		for(const auto& candidate : candidates) {
-			if(device->getFileSystem()->existFile(candidate)) {
-				fontPath = candidate;
-				break;
+		io::path fontPath = findAsset(device->getFileSystem(), "fonts/NotoSansJP-Regular.otf");
+		if(fontPath.empty()) {
+			const io::path fallbacks[] = {
+				io::path("/usr/share/fonts/TTF/OpenSans-Regular.ttf"),
+				io::path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
+			};
+			for(const auto& candidate : fallbacks) {
+				if(device->getFileSystem()->existFile(candidate)) {
+					fontPath = candidate;
+					break;
+				}
 			}
 		}
 		if(fontPath.empty()) {
-			fontPath = candidates[0];
-			std::fprintf(stderr, "Aviso: fonte nao encontrada; usando a fonte embutida.\\n");
+			std::fprintf(stderr, "Aviso: fonte nao encontrada; usando a fonte embutida.\n");
+		} else {
+			std::fprintf(stderr, "Fonte: %s\n", fontPath.c_str());
 		}
 
 		CGUITTFont::FallbackFonts noFallback;
@@ -428,18 +492,19 @@ private:
 	void loadBackground() {
 		const io::path candidates[] = {
 			io::path("textures/bg_menu.png"),
-			io::path("../textures/bg_menu.png"),
 			io::path("textures/bg.png"),
-			io::path("../textures/bg.png"),
 		};
-		for(const auto& c : candidates) {
-			if(device->getFileSystem()->existFile(c)) {
-				bg = driver->getTexture(c);
-				if(bg)
-					return;
+		for(const auto& relative : candidates) {
+			const io::path found = findAsset(device->getFileSystem(), relative);
+			if(found.empty())
+				continue;
+			bg = driver->getTexture(found);
+			if(bg) {
+				std::fprintf(stderr, "Fundo: %s\n", found.c_str());
+				return;
 			}
 		}
-		std::fprintf(stderr, "Aviso: fundo bg_menu.png nao encontrado; usando gradiente.\\n");
+		std::fprintf(stderr, "Aviso: fundo bg_menu.png nao encontrado; usando gradiente.\n");
 	}
 
 	void cleanup() {

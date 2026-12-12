@@ -34,6 +34,9 @@ ninja -C build mockup/edopro-mockup
 ./run-mockup.sh
 ```
 
+Também pode executar direto: `./build/mockup/edopro-mockup`. O fundo e a fonte
+são localizados pelo caminho do executável, então funciona de qualquer diretório.
+
 ## Interação
 
 - Passe o mouse pelos botões para ver o estado de hover.
