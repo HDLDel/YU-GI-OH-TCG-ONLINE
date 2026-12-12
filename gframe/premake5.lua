@@ -49,7 +49,7 @@ local ygopro_config=function(static_core)
 	else
 		excludes { "CGUITTFont/bundled_font.cpp" }
 	end
-	includedirs "../subprojects/ocgcore"
+	includedirs "deps/ocgcore"
 	links { "clzma", "Irrlicht" }
 	filter "system:macosx or ios"
 		links { "iconv" }
@@ -146,8 +146,8 @@ local ygopro_config=function(static_core)
 	filter "system:windows"
 		kind "ConsoleApp"
 		files "ygopro.rc"
-		externalincludedirs { "../subprojects/Irrlicht/include" }
-		dofile("../subprojects/Irrlicht/defines.lua")
+		externalincludedirs { "deps/Irrlicht/include" }
+		dofile("deps/Irrlicht/defines.lua")
 
 	filter { "system:windows", "action:vs*" }
 		files "ygopro.exe.manifest"
@@ -165,7 +165,7 @@ local ygopro_config=function(static_core)
 		links { "sqlite3", "event", "event_pthreads", "dl", "git2", "ssh2" }
 
 	filter "system:haiku"
-		externalincludedirs { "../subprojects/Irrlicht/include" }
+		externalincludedirs { "deps/Irrlicht/include" }
 		links { "sqlite3", "event", "event_pthreads", "fmt", "curl", "freetype", "git2", "ssh2", "network" }
 		links { "png", "bz2" }
 		links { "jpeg" , "z" }

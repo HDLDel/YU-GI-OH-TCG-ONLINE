@@ -315,7 +315,7 @@ workspace "ygo"
 
 	subproject = true
 	if not _OPTIONS["prebuilt-core"] then
-		include "subprojects/ocgcore"
+		include "deps/ocgcore"
 	end
 	if _OPTIONS["bundled-font"] then
 		local bin2c=require("tools.bin2c")
@@ -323,7 +323,7 @@ workspace "ygo"
 	end
 	include "gframe"
 	if os.istarget("windows") or os.istarget("haiku") then
-		include "subprojects/Irrlicht"
+		include "deps/Irrlicht"
 	end
 	if os.istarget("macosx") and _OPTIONS["discord"] then
 		include "discord-launcher"

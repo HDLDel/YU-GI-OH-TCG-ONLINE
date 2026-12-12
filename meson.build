@@ -14,10 +14,11 @@ if host_machine.system() == 'windows'
 	add_global_link_arguments('-municode', language: ['c','cpp'])
 endif
 
-ocgcore_proj = subproject('ocgcore', default_options: ['default_library=static'])
-ocgcore = ocgcore_proj.get_variable('ocgcore_dep')
+# Dependências locais (em vez de submódulos externos)
+# Isso garante total compatibilidade e independence do repositório
+ocgcore_dep = dependency('ocgcore', functions: ['ocgcore_dep'], include_directories: include_directories('deps/ocgcore'), default_options: ['default_library=static'])
 
-irrlicht_dep = dependency('irrlicht_edopro', fallback: ['Irrlicht', 'irrlicht_dep'], default_options: ['default_library=static'])
+irrlicht_dep = dependency('irrlicht', functions: ['irrlicht_edopro'], include_directories: include_directories('deps/irrlicht'), default_options: ['default_library=static'])
 
 bundled_font_dep = dependency('', required: false)
 if get_option('bundled-font') != ''
