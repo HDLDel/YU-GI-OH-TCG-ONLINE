@@ -1,47 +1,37 @@
 @echo off
-title Instalar Dependências EDOPro - Windows
-echo.
+setlocal
+title Instalar Dependencias EDOPro - Windows (MSYS2/MinGW64)
+
 echo ============================================
-echo Instalando dependências via Winget
+echo Instalando dependencias via MSYS2/MinGW64
 echo ============================================
 echo.
 
-echo. [1/7] Instalando build tools...
-winget install --id=MesonBuild.meson --silent
-winget install --id=NeilFabian.ninja --silent
+echo [1/3] Instalando MSYS2 via winget...
+winget install --id MSYS2.MSYS2 -e --silent --accept-package-agreements --accept-source-agreements
 
-echo. [2/7] Instalando compilador...
-winget install --id=msvc --silent || winget install --id=Git.GitForWindows --silent
+if not exist "C:\msys64\usr\bin\bash.exe" (
+    echo.
+    echo MSYS2 nao foi encontrado em C:\msys64
+    echo Instale manualmente em https://www.msys2.org/ e rode este script de novo.
+    echo.
+    pause
+    exit /b 1
+)
 
-echo. [3/7] Instalando bibliotecas gráficas e áudio...
-winget install --id=LibSDL.SDL2 --silent
-winget install --id=SDL2_mixer --silent || echo "SDL2_mixer nao encontrado, instalando manualmente..."
-winget install --id=SFML.SFML --silent || echo "SFML nao encontrado via winget."
-winget install --id=miniaudio.miniaudio --silent || echo "miniaudio nao encontrado via winget."
+set "MSYSTEM=MINGW64"
 
-echo. [4/7] Instalando bibliotecas de suporte...
-winget install --id=.libgit2.libgit2 --silent || echo "libgit2 nao encontrado via winget."
-winget install --id=nlohmann.nlohmann_json --silent || echo "nlohmann_json nao encontrado via winget."
-winget install --id=sqlite.sqlite --silent || echo "sqlite nao encontrado via winget."
-winget install --id=libevent.libevent --silent || echo "libevent nao encontrado via winget."
-
-echo. [5/7] Instalando dependências de script...
-winget install --id=Lua.jupiter.luajit --silent || echo "luajit nao encontrado via winget."
-
-echo. [6/7] Instalando ferramentas adicionais...
-winget install --id=Git.GitForWindows --silent || winget install --id=GitHub.GitDesktop --silent
-
-echo. [7/7] Verificando instalação...
 echo.
-echo Verificando versões:
-meson --version 2>nul || echo "Meson: nao encontrado"
-ninja --version 2>nul || echo "Ninja: nao encontrado"
-gcc --version 2>nul || echo "GCC: nao encontrado (precisa de MinGW)"
+echo [2/3] Atualizando o MSYS2...
+"C:\msys64\usr\bin\bash.exe" -lc "pacman -Syu --noconfirm"
+
+echo.
+echo [3/3] Instalando compilador e bibliotecas...
+"C:\msys64\usr\bin\bash.exe" -lc "pacman -S --noconfirm --needed mingw-w64-x86_64-gcc mingw-w64-x86_64-pkgconf meson ninja mingw-w64-x86_64-freetype mingw-w64-x86_64-libgit2 mingw-w64-x86_64-fmt mingw-w64-x86_64-libevent mingw-w64-x86_64-nlohmann-json mingw-w64-x86_64-curl mingw-w64-x86_64-sqlite3 mingw-w64-x86_64-SDL2 mingw-w64-x86_64-zlib mingw-w64-x86_64-bzip2 mingw-w64-x86_64-libpng mingw-w64-x86_64-libjpeg-turbo git"
 
 echo.
 echo ============================================
-echo Concluido! Dependencias instaladas.
-echo Execute build-edopro.bat para compilar.
+echo Dependencias instaladas!
+echo Agora execute build.bat
 echo ============================================
-echo.
 pause

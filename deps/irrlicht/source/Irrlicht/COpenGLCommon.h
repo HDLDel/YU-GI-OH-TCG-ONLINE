@@ -79,7 +79,7 @@
 	#if defined(_IRR_OPENGL_USE_EXTPOINTER_)
 	#include "vendored/GL/glext.h"
 	#undef GLX_ARB_get_proc_address
-	#include "vendored/glxext.h"
+	#include "vendored/GL/glxext.h"
 	#endif
 #endif
 

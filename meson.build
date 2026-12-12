@@ -2,6 +2,8 @@ project('edopro', ['c', 'cpp'],
 	license : 'AGPL-3.0-or-later',
 	default_options : ['cpp_std=c++17', 'warning_level=3', 'cpp_rtti=false'],
 	version : '41.0.2',
+	meson_version : '>= 1.3.0',
+	subproject_dir : 'deps',
 )
 
 #meson doesn't pass no-rtti flag to objcpp sources
@@ -15,10 +17,12 @@ if host_machine.system() == 'windows'
 endif
 
 # Dependências locais (em vez de submódulos externos)
-# Isso garante total compatibilidade e independence do repositório
-ocgcore_dep = dependency('ocgcore', functions: ['ocgcore_dep'], include_directories: include_directories('deps/ocgcore'), default_options: ['default_library=static'])
+# subproject_dir = 'deps' faz o Meson procurar os subprojetos em deps/
+ocgcore_proj = subproject('ocgcore', default_options: ['default_library=static'])
+ocgcore_dep = ocgcore_proj.get_variable('ocgcore_dep')
 
-irrlicht_dep = dependency('irrlicht', functions: ['irrlicht_edopro'], include_directories: include_directories('deps/irrlicht'), default_options: ['default_library=static'])
+irrlicht_proj = subproject('irrlicht', default_options: ['default_library=static', 'sdl-version=sdl2'])
+irrlicht_dep = irrlicht_proj.get_variable('irrlicht_dep')
 
 bundled_font_dep = dependency('', required: false)
 if get_option('bundled-font') != ''
@@ -42,7 +46,14 @@ if host_machine.system() == 'windows'
 else
 	libevent_dep = dependency('libevent_pthreads')
 endif
-nlohmann_dep = dependency('nlohmann_json')
+# nlohmann_json: usa o pacote do sistema quando disponível,
+# senão cai para o header vendorizado em deps/nlohmann_json
+nlohmann_dep = dependency('nlohmann_json', required: false)
+if not nlohmann_dep.found()
+	nlohmann_dep = declare_dependency(
+		include_directories: include_directories('deps/nlohmann_json/include'),
+	)
+endif
 curl_dep = dependency('libcurl')
 sqlite3_dep = dependency('sqlite3')
 

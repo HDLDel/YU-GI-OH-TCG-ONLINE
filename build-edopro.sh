@@ -1,28 +1,50 @@
 #!/bin/bash
 # build-edopro.sh - Compila o EDOPro (fork independente)
-# Usage: ./build-edopro.sh
-# Este script substitui a necessidade de submódulos git,
-# usando as dependências locais em deps/ocgcore e deps/irrlicht.
+# Uso: ./build-edopro.sh
+# Usa as dependências locais em deps/ocgcore, deps/irrlicht e deps/nlohmann_json.
 
 set -e
 
+cd "$(dirname -- "$0")"
+
+# Meson/Ninja instalados via pip ficam em ~/.local/bin
+export PATH="$HOME/.local/bin:$PATH"
+
 echo "🔨 Iniciando build do EDOPro (Fork Independente)..."
 
-# 1. Verificar se diretórios de dependências existem
-if [ ! -d "deps/ocgcore" ] || [ ! -d "deps/irrlicht" ]; then
-    echo "⚠️  Aviso: Pastas deps/ocgcore/ ou deps/irrlicht/ não encontradas."
-    echo "       As dependências podem precisar ser baixadas ou o build falhará."
-    echo "       Rode './install-deps-edopro.sh' primeiro se precisar de ajuda."
+if ! command -v meson >/dev/null 2>&1; then
+    echo "❌ Meson não encontrado no PATH."
+    echo "   Rode ./install-deps-edopro.sh ou instale com: pip install --user meson"
+    exit 1
 fi
 
-# 2. Configurar build com Meson (sem submódulos externos)
-if [ ! -d "build" ]; then
-    echo "⚙️  Configurando build com Meson (dependências locais)..."
-    meson setup build -Denable-gui=true
+if ! command -v ninja >/dev/null 2>&1; then
+    echo "❌ Ninja não encontrado no PATH."
+    echo "   Rode ./install-deps-edopro.sh"
+    exit 1
+fi
+
+if [ ! -d "deps/ocgcore" ] || [ ! -d "deps/irrlicht" ]; then
+    echo "❌ Pastas deps/ocgcore ou deps/irrlicht não encontradas."
+    echo "   O código das dependências precisa estar integrado no repositório."
+    exit 1
+fi
+
+# miniaudio é embutido no projeto (gframe/SoundBackends/miniaudio), não precisa de lib externa
+MESON_FLAGS=(-Dsound=miniaudio)
+
+if [ ! -f "build/build.ninja" ]; then
+    echo "⚙️  Configurando build com Meson..."
+    rm -rf build
+    meson setup build "${MESON_FLAGS[@]}"
+else
+    echo "⚙️  Reconfigurando build existente..."
+    meson setup --reconfigure build "${MESON_FLAGS[@]}"
 fi
 
 echo "🚀 Compilando..."
 ninja -C build
 
 echo "✅ Build concluído!"
-echo "📍 Executável está em: build/edopro (ou conforme configurado no Meson)"
+echo "📍 Executável: build/gframe/EDOPro"
+echo "▶️  Para rodar: ./run-edopro.sh"

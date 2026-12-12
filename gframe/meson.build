@@ -177,7 +177,7 @@ if get_option('update-url') != ''
 endif
 
 edopro_deps = [
-	ocgcore,
+	ocgcore_dep,
 	irrlicht_dep,
 	freetype2_dep,
 	libgit2_dep,
@@ -187,9 +187,9 @@ edopro_deps = [
 	curl_dep,
 	sqlite3_dep,
 	lzma_dep,
-	sound_deps,
 	bundled_font_dep,
 ]
+edopro_deps += sound_deps
 if get_option('discord') != ''
 	compile_args += '-DDISCORD_APP_ID="' + get_option('discord') + '"'
 	edopro_deps += dependency('discord-rpc')

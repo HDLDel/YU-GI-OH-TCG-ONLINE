@@ -438,7 +438,7 @@ irrlicht_lib = library(
 	objcpp_args: irrlicht_defines,
 	objc_args: irrlicht_defines,
 	cpp_static_args: '-D_IRR_STATIC_LIB_',
-	include_directories: irrlicht_inc + include_directories('./'),
+	include_directories: irrlicht_inc + include_directories('./') + include_directories('./vendored/GL'),
 	sources: irrlicht_sources,
     dependencies: irrlicht_deps,
     install : true,
