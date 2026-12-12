@@ -79,3 +79,4 @@ if host_machine.system() == 'darwin' and sounds.contains('miniaudio')
 endif
 
 subdir('gframe')
+subdir('mockup')

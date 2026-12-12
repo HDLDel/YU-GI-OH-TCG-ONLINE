@@ -48,3 +48,5 @@ ninja -C build
 echo "✅ Build concluído!"
 echo "📍 Executável: build/gframe/EDOPro"
 echo "▶️  Para rodar: ./run-edopro.sh"
+echo "🖼️  Prévia visual: build/mockup/edopro-mockup"
+echo "▶️  Para abrir a prévia: ./run-mockup.sh"

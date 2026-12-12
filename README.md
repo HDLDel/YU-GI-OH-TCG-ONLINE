@@ -27,6 +27,37 @@ Este projeto é um fork do YGOPro client, powered por nosso próprio fork do ocg
 - [WindBot Ignite](https://github.com/ProjectIgnis/windbot/) - Ferramentas complementares
 - Outros projetos da comunidade Ignis podem ser encontrados no GitHub organization
 
+## Compilação
+
+### Linux
+
+```bash
+./install-deps-edopro.sh   # apenas na primeira vez
+./build-edopro.sh
+./run-edopro.sh
+```
+
+### Windows
+
+```bat
+install-deps.bat
+build.bat
+build\gframe\EDOPro.exe
+```
+
+Os scripts usam **Meson/Ninja** e as dependências integradas em `deps/` (ocgcore, Irrlicht e nlohmann_json).
+
+## Prévia visual do novo tema
+
+Antes de aplicar o novo visual nas telas do jogo, existe um **mockup nativo em Irrlicht** para avaliar a direção visual:
+
+```bash
+./build-edopro.sh
+./run-mockup.sh
+```
+
+A janela mostra menu principal, campo de duelo estilizado, estados de hover, modal de saída e toasts. O código fica em `mockup/` e usa a mesma fonte e o mesmo `CGUITTFont` do projeto.
+
 ## Como Contribuir
 
 Como este é um projeto focado em uso entre amigos, contributions são bem-vindas principalmente para:

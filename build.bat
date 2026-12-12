@@ -35,5 +35,6 @@ echo.
 echo ============================================
 echo Build concluido!
 echo Executavel: build\gframe\EDOPro.exe
+echo Previa visual: build\mockup\edopro-mockup.exe
 echo ============================================
 pause
