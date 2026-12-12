@@ -441,7 +441,7 @@ private:
 			return false;
 		}
 
-		device->setWindowCaption(L"EDOPro - Prévia visual (mesmo layout, nova pele)");
+		device->setWindowCaption(L"YU-Gi-OH BR CLASSICO-FB 0.9 beta");
 		driver = device->getVideoDriver();
 		env = device->getGUIEnvironment();
 		loadFonts();
