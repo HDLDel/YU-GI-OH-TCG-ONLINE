@@ -1,39 +1,51 @@
-# [Project Ignis](https://github.com/ProjectIgnis): EDOPro
+# YU-GI-OH TCG-ONLINE (EDOPro)
 
-The bleeding-edge automatic duel simulator, a fork of the [YGOPro client](https://github.com/Fluorohydride/ygopro).
+## Aviso Importante sobre Compatibilidade
 
-All YGOPro forks and known automatic duel simulators are powered by the [YGOPro core (ocgcore)](https://github.com/Fluorohydride/ygopro-core), an automated scripting engine for the Yu-Gi-Oh! Official Card Game. EDOPro is powered by our own [ocgcore fork](https://github.com/edo9300/ygopro-core).
+**Este fork (EDOPro) pode ser incompatível com projetos anteriores e outros simuladores YGOPro.** Devido às muitas mudanças acumuladas neste cliente e em seu core (ocgcore), ele é incompatível com simuladores não derivados desta fork. Este repositório destina-se exclusivamente ao uso entre amigos e grupos de jogo, não sendo recomendado para uso geral ou projetos que exigem compatibilidade com versões oficiais ou outros simuladores.
 
-Due to many accumulated changes in this client and its core, it is incompatible with simulators not derived from this fork.
+## Sobre este Projeto
 
-This repository is for the game client only. Related Ignis projects:
-- [Canonical card script collection](https://github.com/ProjectIgnis/CardScripts)
-- [Canonical card databases collection](https://github.com/ProjectIgnis/BabelCdb)
-- [WindBot Ignite](https://github.com/ProjectIgnis/windbot/)
+**YU-GI-OH TCG-ONLINE** (conhecido como EDOPro) é um simulador de duelos automático, uma versão avançada e "de sangria" (bleeding-edge) do clássico YGOPro. Este projeto é mantido por uma colaboração internacional de voluntários e fãs de Yu-Gi-Oh!
 
-## Contributing
+## ⚠️ Uso Restrito a Amigos e Grupos
 
-Please keep all usage questions and Windows and macOS bug reports on Discord; do not open an issue or pull request for this purpose.
-We are not taking suggestions or feature requests and the issue tracker is not to be used for this purpose either.
+**Este projeto foi desenvolvido para uso exclusivo entre amigos e grupos de jogo.** Não recomendamos o uso deste fork para:
+- Servidores públicos de duelo
+- Competições oficiais ou torneios
+- Divulgação em grandes comunidades
+- Qualquer uso que exija compatibilidade com versões oficiais do YGOPro
 
-Otherwise, pull requests are welcome! It might take some time for them to be evaluated since we are pretty swamped with a lot work to be done.
+As mecânicas, cartas e regras foram modificadas para grupos de amigos, podendo não seguir as regras oficiais mais recentes do Yu-Gi-Oh! da Konami.
 
-Check out the [wiki](https://github.com/edo9300/edopro/wiki/) for possibly outdated build instructions and a partial user manual.
+## História e Origem
 
-## Project Ignis
+Este projeto é um fork do YGOPro client, powered por nosso próprio fork do ocgcore. Devido às muitas mudanças acumuladas ao longo do tempo, tornou-se incompatível com simuladores não derivados desta fork.
 
-We are an international, open-source collaboration staffed entirely by volunteers and we welcome support on our projects.
-Reach out to us on Discord to learn how to contribute and join!
+## Projetos Relacionados
 
-_Ignis_ is the fire and light of knowledge passed from the gods to humanity in Greco-Roman mythology.
-This represents our vision for all of our projects and work and recognizes the contribution of every individual on the team.
+- [WindBot Ignite](https://github.com/ProjectIgnis/windbot/) - Ferramentas complementares
+- Outros projetos da comunidade Ignis podem ser encontrados no GitHub organization
 
-[Debut announcement on Reddit](https://www.reddit.com/r/yugioh/comments/fvdn7v/presenting_project_ignis_edopro_the_opensource/).
+## Como Contribuir
 
-## License
+Como este é um projeto focado em uso entre amigos, contributions são bem-vindas principalmente para:
+- Novas cartas e scripts para uso pessoal/grupal
+- Melhorias de interface para grupos de amigos
+- Bug fixes que não quebrem a compatibilidade do grupo
 
-EDOPro is free/libre and open source software licensed under the GNU Affero General Public License, version 3 or later.
-Dependencies and resources may be provided under different licenses.
-Please see [LICENSE](https://github.com/edo9300/edopro/blob/master/LICENSE) and [COPYING](https://github.com/edo9300/edopro/blob/master/COPYING) for more details.
+Para suggestions ou feature requests, entre em contato pela nossa comunidade discords ou canais oficiais.
 
-Yu-Gi-Oh! is a trademark of Shueisha and Konami. This project is not affiliated with or endorsed by Shueisha or Konami.
+## Licença
+
+EDOPro é software livre e de código aberto licenciado sob a GNU Affero General Public License, versão 3 ou mais recente (AGPL-3.0-or-later).
+
+Dependências e recursos podem ser fornecidos sob diferentes licenças. Por favor, consulte [LICENSE](LICENSE) e [COPYING](COPYING) para mais detalhes.
+
+## Marca Registrada
+
+Yu-Gi-Oh! é uma marca registrada de Shueisha e Konami. Este projeto não está afiliado ou endossado por Shueisha ou Konami.
+
+---
+
+**Divirta-se dulando com seus amigos!** 🃏🎮
