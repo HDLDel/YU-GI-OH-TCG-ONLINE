@@ -1,20 +1,23 @@
 #!/bin/bash
-# build-edopro.sh - Compila o EDOPro após dependências instaladas
+# build-edopro.sh - Compila o EDOPro (fork independente)
 # Usage: ./build-edopro.sh
+# Este script substitui a necessidade de submódulos git,
+# usando as dependências locais em deps/ocgcore e deps/irrlicht.
 
 set -e
 
-echo "🔨 Iniciando build do EDOPro..."
+echo "🔨 Iniciando build do EDOPro (Fork Independente)..."
 
-# 1. Inicializar submódulos se ainda não estiverem
+# 1. Verificar se diretórios de dependências existem
 if [ ! -d "deps/ocgcore" ] || [ ! -d "deps/irrlicht" ]; then
-    echo "📦 Inicializando submódulos git..."
-    git submodule update --init --recursive
+    echo "⚠️  Aviso: Pastas deps/ocgcore/ ou deps/irrlicht/ não encontradas."
+    echo "       As dependências podem precisar ser baixadas ou o build falhará."
+    echo "       Rode './install-deps-edopro.sh' primeiro se precisar de ajuda."
 fi
 
-# 2. Verificar se build directory existe
+# 2. Configurar build com Meson (sem submódulos externos)
 if [ ! -d "build" ]; then
-    echo "⚙️  Configurando build com Meson..."
+    echo "⚙️  Configurando build com Meson (dependências locais)..."
     meson setup build -Denable-gui=true
 fi
 
@@ -22,4 +25,4 @@ echo "🚀 Compilando..."
 ninja -C build
 
 echo "✅ Build concluído!"
-echo "📍 Executável está em: build/edopro (ou build/edopro_client)"
+echo "📍 Executável está em: build/edopro (ou conforme configurado no Meson)"
