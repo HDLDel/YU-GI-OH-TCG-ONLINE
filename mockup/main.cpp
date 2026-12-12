@@ -605,7 +605,12 @@ private:
 			if(!handled) {
 				for(int i = 0; i < TOP_COUNT; ++i) {
 					if(topItems[i].isPointInside(pt)) {
-						showToast(std::wstring(L"Prévia visual: ") + TOP_ITEMS[i], now);
+						if(i == 1) {
+							// "Sobre": mostra referências do Project Ignis (sem o YU-Gi-OH BR)
+							showToast(L"Prévia visual: Sobre - Project Ignis: EDOPro\nCopyright (C) 2020-2026 Edoardo Lolletti e outros\nCard scripts e recursos por Project Ignis.", now);
+						} else {
+							showToast(std::wstring(L"Prévia visual: ") + TOP_ITEMS[i], now);
+						}
 						break;
 					}
 				}
