@@ -56,7 +56,7 @@ Antes de aplicar o novo visual nas telas do jogo, existe um **mockup nativo em I
 ./run-mockup.sh
 ```
 
-A janela mostra menu principal, campo de duelo estilizado, estados de hover, modal de saída e toasts. O código fica em `mockup/` e usa a mesma fonte e o mesmo `CGUITTFont` do projeto.
+O mockup reproduz o **mesmo menu principal** do EDOPro, com as mesmas posições do jogo real (`1024x640`, janela do menu em `510 ± largura/2`, `y = 200..450`, botões `260x30`). Só a pele muda: cores, tipografia, cantos, sombras e estados de hover. O código fica em `mockup/` e usa a mesma fonte e o mesmo `CGUITTFont` do projeto.
 
 ## Como Contribuir
 

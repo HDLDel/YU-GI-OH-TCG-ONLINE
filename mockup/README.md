@@ -1,17 +1,23 @@
 # Prévia visual do novo tema
 
-Este diretório contém um **mockup nativo em Irrlicht** da interface proposta para
-o EDOPro. Ele não é o jogo: serve para abrir, interagir e avaliar a linguagem
-visual antes de aplicar as mudanças nas telas reais.
+Este diretório contém um **mockup nativo em Irrlicht** da nova pele do EDOPro.
 
-## O que aparece
+> **Regra do projeto:** a refatoração visual mexe **apenas na aparência**.
+> Posições, tamanhos e fluxo das telas continuam iguais aos do jogo real.
 
-- Janela principal com barra superior, status de servidor e versão.
-- Painel de menu com botões em estados normal/hover.
-- Prévia de um campo de duelo com slots, cartas viradas para baixo, barras de LP
-  e indicador de fases.
-- Modal de confirmação ao clicar em **Sair** (com botão de cancelar).
-- Toasts de "Em breve" ao clicar nos outros modos.
+Por isso o mockup reproduz o **mesmo menu principal** do EDOPro, com as mesmas
+coordenadas de `gframe/game.cpp`:
+
+- Base de layout `1024 x 640` (igual ao `env->getRootGUIElement()`).
+- Janela do menu em `x = 510 ± mainMenuWidth/2`, `y = 200..450`.
+- `mainMenuWidth = max(280, largura do título de versão + 15)`.
+- Botões `260 x 30` na base, espaçamento vertical de `35`, começando em `y = 30`.
+- Barra de menu superior (`Repositórios`, `Sobre`, `Versão`).
+- Botão de configurações `30 x 30` no canto inferior esquerdo.
+- Rótulos em português, como em `config/languages/Português/strings.conf`.
+
+O que muda é só a **pele**: paleta navy/dourado, tipografia, cantos arredondados,
+sombras, brilho no hover e um leve tratamento no fundo (`textures/bg_menu.png`).
 
 ## Como compilar e abrir
 
@@ -28,9 +34,17 @@ ninja -C build mockup/edopro-mockup
 ./run-mockup.sh
 ```
 
+## Interação
+
+- Passe o mouse pelos botões para ver o estado de hover.
+- Clique nos itens para um aviso de prévia (as telas reais ainda não foram trocadas).
+- **Sair** fecha a prévia, exatamente como no jogo.
+- `ESC` também fecha.
+- A janela é redimensionável; o menu mantém o tamanho e apenas se recentraliza,
+  do mesmo jeito que o EDOPro faz em `Game::ResizeWin`.
+
 ## Observações
 
 - Usa a fonte `fonts/NotoSansJP-Regular.otf` do repositório.
 - Usa o mesmo Irrlicht e o mesmo `CGUITTFont` do jogo.
-- Todo o desenho é feito com primitivas 2D, sem texturas externas.
-- A janela é redimensionável; o layout se adapta.
+- Nenhuma textura externa além do fundo `textures/bg_menu.png`.
